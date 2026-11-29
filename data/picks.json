@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28 16:11 ET",
+ "updatedAt": "2026-11-28 21:07 ET",
  "today": "2026-11-28",
  "models": {
   "A": {
@@ -198,16 +198,6 @@
      "won": false
     },
     {
-     "team": "BKN",
-     "status": "one game",
-     "side": "Under",
-     "last": 2.49,
-     "prev": 0.1,
-     "last_date": "2026-11-27",
-     "last_opp": "TOR",
-     "won": false
-    },
-    {
      "team": "BOS",
      "status": "one game",
      "side": "Under",
@@ -278,16 +268,6 @@
      "won": false
     },
     {
-     "team": "WSH",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.84,
-     "prev": 1.03,
-     "last_date": "2026-11-24",
-     "last_opp": "BOS",
-     "won": false
-    },
-    {
      "team": "CLE",
      "status": "one game",
      "side": "Over",
@@ -295,16 +275,6 @@
      "prev": -0.29,
      "last_date": "2026-11-25",
      "last_opp": "NY",
-     "won": false
-    },
-    {
-     "team": "ORL",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.8,
-     "prev": -1.11,
-     "last_date": "2026-11-24",
-     "last_opp": "DET",
      "won": false
     },
     {
@@ -338,9 +308,9 @@
    },
    "passed_record": {
     "w": 12,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "units": 5.91
+    "units": 4.91
    },
    "history": [
     {
@@ -349,9 +319,11 @@
      "tip": "2026-11-28T22:00Z",
      "matchup": "ORL @ WSH",
      "side": "Over",
-     "line": 217.5,
-     "posted": "2026-11-28 16:11 ET",
-     "passed": true
+     "line": 219.5,
+     "posted": "2026-11-28 17:11 ET",
+     "passed": true,
+     "final": 207,
+     "result": "L"
     },
     {
      "id": "401909334",
@@ -691,26 +663,6 @@
      "won": false
     },
     {
-     "team": "ORL",
-     "status": "triggered",
-     "side": "Over",
-     "last": -0.91,
-     "prev": -1.23,
-     "last_date": "2026-11-24",
-     "last_opp": "DET",
-     "won": false
-    },
-    {
-     "team": "BKN",
-     "status": "one game",
-     "side": "Under",
-     "last": 2.8,
-     "prev": 0.41,
-     "last_date": "2026-11-27",
-     "last_opp": "TOR",
-     "won": false
-    },
-    {
      "team": "LAL",
      "status": "one game",
      "side": "Under",
@@ -813,7 +765,7 @@
      "matchup": "IND @ CHI",
      "side": "Over",
      "line": 231.5,
-     "posted": "2026-11-28 16:11 ET",
+     "posted": "2026-11-28 17:11 ET",
      "passed": false
     }
    ],
@@ -829,7 +781,7 @@
     },
     {
      "team": "CHI",
-     "gap": -0.55
+     "gap": -0.56
     },
     {
      "team": "MEM",
@@ -837,25 +789,9 @@
     },
     {
      "team": "IND",
-     "gap": -0.4
+     "gap": -0.41
     }
    ]
-  },
-  "R": {
-   "record": {
-    "w": 0,
-    "l": 0,
-    "p": 0,
-    "units": 0.0
-   },
-   "passed_record": {
-    "w": 0,
-    "l": 0,
-    "p": 0,
-    "units": 0
-   },
-   "history": [],
-   "watch": []
   }
  }
 }
