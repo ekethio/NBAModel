@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03 16:00 ET",
- "today": "2026-12-03",
+ "updatedAt": "2026-12-04 05:40 ET",
+ "today": "2026-12-04",
  "models": {
   "A": {
    "record": {
@@ -306,6 +306,16 @@
      "won": true
     },
     {
+     "team": "CLE",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.06,
+     "prev": -0.3,
+     "last_date": "2026-12-03",
+     "last_opp": "CHI",
+     "won": true
+    },
+    {
      "team": "DEN",
      "status": "one game",
      "side": "Over",
@@ -324,6 +334,26 @@
      "last_date": "2026-12-02",
      "last_opp": "ATL",
      "won": true
+    },
+    {
+     "team": "POR",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.95,
+     "prev": -0.12,
+     "last_date": "2026-12-03",
+     "last_opp": "UTAH",
+     "won": true
+    },
+    {
+     "team": "CHI",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.92,
+     "prev": -0.05,
+     "last_date": "2026-12-03",
+     "last_opp": "CLE",
+     "won": false
     }
    ]
   },
@@ -341,6 +371,16 @@
     "units": 4.82
    },
    "history": [
+    {
+     "id": "401909451",
+     "date": "2026-12-04",
+     "tip": "2026-12-05T02:30Z",
+     "matchup": "SA @ DAL",
+     "side": "Over",
+     "line": 224.5,
+     "posted": "2026-12-04 05:40 ET",
+     "passed": true
+    },
     {
      "id": "401910084",
      "date": "2026-12-02",
@@ -819,6 +859,16 @@
      "won": true
     },
     {
+     "team": "CLE",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.97,
+     "prev": -0.21,
+     "last_date": "2026-12-03",
+     "last_opp": "CHI",
+     "won": true
+    },
+    {
      "team": "PHX",
      "status": "one game",
      "side": "Under",
@@ -827,6 +877,16 @@
      "last_date": "2026-12-02",
      "last_opp": "SAC",
      "won": true
+    },
+    {
+     "team": "CHI",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.91,
+     "prev": -0.04,
+     "last_date": "2026-12-03",
+     "last_opp": "CLE",
+     "won": false
     },
     {
      "team": "DEN",
@@ -919,7 +979,7 @@
     },
     {
      "team": "MIA",
-     "gap": -0.85
+     "gap": -0.83
     },
     {
      "team": "CHI",
