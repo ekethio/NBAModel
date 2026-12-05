@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04 05:40 ET",
+ "updatedAt": "2026-12-04 21:55 ET",
  "today": "2026-12-04",
  "models": {
   "A": {
@@ -975,7 +975,7 @@
    "fastest": [
     {
      "team": "ATL",
-     "gap": -1.13
+     "gap": -1.11
     },
     {
      "team": "MIA",
