@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04 21:55 ET",
- "today": "2026-12-04",
+ "updatedAt": "2026-12-05 10:56 ET",
+ "today": "2026-12-05",
  "models": {
   "A": {
    "record": {
@@ -365,10 +365,10 @@
     "units": 1.36
    },
    "passed_record": {
-    "w": 13,
+    "w": 14,
     "l": 7,
     "p": 0,
-    "units": 4.82
+    "units": 5.73
    },
    "history": [
     {
@@ -379,7 +379,9 @@
      "side": "Over",
      "line": 224.5,
      "posted": "2026-12-04 05:40 ET",
-     "passed": true
+     "passed": true,
+     "final": 251,
+     "result": "W"
     },
     {
      "id": "401910084",
@@ -786,16 +788,6 @@
      "prev": -1.58,
      "last_date": "2026-12-02",
      "last_opp": "MIL",
-     "won": false
-    },
-    {
-     "team": "DAL",
-     "status": "triggered",
-     "side": "Over",
-     "last": -0.83,
-     "prev": -1.46,
-     "last_date": "2026-12-02",
-     "last_opp": "ORL",
      "won": false
     },
     {
