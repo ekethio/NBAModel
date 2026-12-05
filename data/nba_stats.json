@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04 21:53 UTC",
+  "updatedAt": "2026-12-05 15:55 UTC",
   "season": "2026-27",
   "leagueAvgPoints": 225.4,
   "leagueAvgPace": 98.8,
   "pointsThreshold": 228,
-  "totalGames": 325,
+  "totalGames": 327,
   "pointsData": [
     {
       "team": "Chicago Bulls",
@@ -29,9 +29,9 @@
       "l20Pts": 236.3,
       "l14Pts": 233.6,
       "l7Pts": 232.1,
-      "adjL7Pts": 231.7,
+      "adjL7Pts": 231.9,
       "l3Pts": 231.3,
-      "adjL3Pts": 227.4,
+      "adjL3Pts": 227.8,
       "over228": 13,
       "games": 21,
       "ptsScore": 235.5
@@ -59,12 +59,12 @@
       "l20Pts": 232.3,
       "l14Pts": 232.4,
       "l7Pts": 227.6,
-      "adjL7Pts": 227.5,
+      "adjL7Pts": 227.3,
       "l3Pts": 230.3,
       "adjL3Pts": 229.1,
       "over228": 13,
       "games": 23,
-      "ptsScore": 233.1
+      "ptsScore": 233.0
     },
     {
       "team": "Denver Nuggets",
@@ -74,9 +74,9 @@
       "l20Pts": 229.3,
       "l14Pts": 229.5,
       "l7Pts": 236.7,
-      "adjL7Pts": 236.8,
+      "adjL7Pts": 236.7,
       "l3Pts": 218.7,
-      "adjL3Pts": 222.1,
+      "adjL3Pts": 222.3,
       "over228": 8,
       "games": 20,
       "ptsScore": 230.1
@@ -106,7 +106,7 @@
       "l7Pts": 229.1,
       "adjL7Pts": 232.0,
       "l3Pts": 234.7,
-      "adjL3Pts": 239.1,
+      "adjL3Pts": 238.7,
       "over228": 12,
       "games": 23,
       "ptsScore": 228.4
@@ -119,9 +119,9 @@
       "l20Pts": 227.0,
       "l14Pts": 228.4,
       "l7Pts": 227.4,
-      "adjL7Pts": 226.3,
+      "adjL7Pts": 226.5,
       "l3Pts": 224.0,
-      "adjL3Pts": 223.4,
+      "adjL3Pts": 223.7,
       "over228": 9,
       "games": 22,
       "ptsScore": 227.3
@@ -134,9 +134,9 @@
       "l20Pts": 226.3,
       "l14Pts": 226.9,
       "l7Pts": 228.7,
-      "adjL7Pts": 226.0,
+      "adjL7Pts": 226.3,
       "l3Pts": 230.7,
-      "adjL3Pts": 223.2,
+      "adjL3Pts": 223.6,
       "over228": 9,
       "games": 22,
       "ptsScore": 226.7
@@ -164,7 +164,7 @@
       "l20Pts": 228.2,
       "l14Pts": 224.0,
       "l7Pts": 211.3,
-      "adjL7Pts": 210.4,
+      "adjL7Pts": 210.2,
       "l3Pts": 221.7,
       "adjL3Pts": 217.7,
       "over228": 13,
@@ -172,34 +172,34 @@
       "ptsScore": 226.1
     },
     {
-      "team": "Atlanta Hawks",
-      "avgPts": 227.6,
-      "homePts": 235.3,
-      "awayPts": 221.8,
-      "l20Pts": 226.1,
-      "l14Pts": 225.5,
-      "l7Pts": 215.0,
-      "adjL7Pts": 219.5,
-      "l3Pts": 230.3,
-      "adjL3Pts": 229.4,
-      "over228": 11,
-      "games": 21,
-      "ptsScore": 226.0
+      "team": "San Antonio Spurs",
+      "avgPts": 225.2,
+      "homePts": 219.2,
+      "awayPts": 232.3,
+      "l20Pts": 225.0,
+      "l14Pts": 224.3,
+      "l7Pts": 231.4,
+      "adjL7Pts": 232.3,
+      "l3Pts": 245.7,
+      "adjL3Pts": 245.1,
+      "over228": 13,
+      "games": 24,
+      "ptsScore": 225.7
     },
     {
-      "team": "Philadelphia 76ers",
-      "avgPts": 225.0,
-      "homePts": 225.9,
-      "awayPts": 223.9,
-      "l20Pts": 225.3,
-      "l14Pts": 230.7,
-      "l7Pts": 222.7,
-      "adjL7Pts": 219.4,
-      "l3Pts": 215.3,
-      "adjL3Pts": 213.3,
-      "over228": 9,
-      "games": 23,
-      "ptsScore": 225.4
+      "team": "Atlanta Hawks",
+      "avgPts": 226.5,
+      "homePts": 232.3,
+      "awayPts": 221.8,
+      "l20Pts": 225.9,
+      "l14Pts": 225.0,
+      "l7Pts": 211.6,
+      "adjL7Pts": 216.0,
+      "l3Pts": 218.7,
+      "adjL3Pts": 214.8,
+      "over228": 11,
+      "games": 22,
+      "ptsScore": 225.0
     },
     {
       "team": "Oklahoma City Thunder",
@@ -224,12 +224,42 @@
       "l20Pts": 226.9,
       "l14Pts": 221.3,
       "l7Pts": 218.3,
-      "adjL7Pts": 217.6,
+      "adjL7Pts": 217.4,
       "l3Pts": 210.7,
       "adjL3Pts": 211.5,
       "over228": 9,
       "games": 21,
       "ptsScore": 224.7
+    },
+    {
+      "team": "Dallas Mavericks",
+      "avgPts": 224.7,
+      "homePts": 222.1,
+      "awayPts": 227.8,
+      "l20Pts": 223.9,
+      "l14Pts": 224.9,
+      "l7Pts": 222.9,
+      "adjL7Pts": 225.3,
+      "l3Pts": 225.7,
+      "adjL3Pts": 232.1,
+      "over228": 6,
+      "games": 22,
+      "ptsScore": 224.5
+    },
+    {
+      "team": "Philadelphia 76ers",
+      "avgPts": 224.2,
+      "homePts": 225.9,
+      "awayPts": 222.2,
+      "l20Pts": 225.7,
+      "l14Pts": 230.1,
+      "l7Pts": 214.7,
+      "adjL7Pts": 211.8,
+      "l3Pts": 209.0,
+      "adjL3Pts": 207.2,
+      "over228": 9,
+      "games": 24,
+      "ptsScore": 224.3
     },
     {
       "team": "Portland Trail Blazers",
@@ -254,7 +284,7 @@
       "l20Pts": 225.3,
       "l14Pts": 225.6,
       "l7Pts": 214.7,
-      "adjL7Pts": 214.0,
+      "adjL7Pts": 213.8,
       "l3Pts": 217.3,
       "adjL3Pts": 219.0,
       "over228": 10,
@@ -269,27 +299,12 @@
       "l20Pts": 225.8,
       "l14Pts": 220.9,
       "l7Pts": 217.3,
-      "adjL7Pts": 217.9,
+      "adjL7Pts": 217.8,
       "l3Pts": 216.3,
       "adjL3Pts": 213.9,
       "over228": 10,
       "games": 21,
       "ptsScore": 224.1
-    },
-    {
-      "team": "San Antonio Spurs",
-      "avgPts": 224.1,
-      "homePts": 219.2,
-      "awayPts": 230.4,
-      "l20Pts": 224.1,
-      "l14Pts": 222.6,
-      "l7Pts": 224.9,
-      "adjL7Pts": 224.2,
-      "l3Pts": 239.0,
-      "adjL3Pts": 242.0,
-      "over228": 12,
-      "games": 23,
-      "ptsScore": 223.9
     },
     {
       "team": "Memphis Grizzlies",
@@ -299,9 +314,9 @@
       "l20Pts": 225.6,
       "l14Pts": 223.1,
       "l7Pts": 206.6,
-      "adjL7Pts": 210.0,
+      "adjL7Pts": 210.1,
       "l3Pts": 194.7,
-      "adjL3Pts": 196.4,
+      "adjL3Pts": 196.7,
       "over228": 9,
       "games": 23,
       "ptsScore": 223.7
@@ -314,27 +329,12 @@
       "l20Pts": 223.8,
       "l14Pts": 220.6,
       "l7Pts": 220.7,
-      "adjL7Pts": 220.1,
+      "adjL7Pts": 219.9,
       "l3Pts": 228.3,
-      "adjL3Pts": 226.8,
+      "adjL3Pts": 226.4,
       "over228": 9,
       "games": 21,
       "ptsScore": 223.0
-    },
-    {
-      "team": "Dallas Mavericks",
-      "avgPts": 223.4,
-      "homePts": 219.5,
-      "awayPts": 227.8,
-      "l20Pts": 222.7,
-      "l14Pts": 222.9,
-      "l7Pts": 217.0,
-      "adjL7Pts": 219.8,
-      "l3Pts": 216.0,
-      "adjL3Pts": 222.2,
-      "over228": 5,
-      "games": 21,
-      "ptsScore": 222.8
     },
     {
       "team": "Minnesota Timberwolves",
@@ -359,7 +359,7 @@
       "l20Pts": 220.8,
       "l14Pts": 222.1,
       "l7Pts": 220.0,
-      "adjL7Pts": 219.4,
+      "adjL7Pts": 219.2,
       "l3Pts": 222.7,
       "adjL3Pts": 223.3,
       "over228": 8,
@@ -374,12 +374,12 @@
       "l20Pts": 222.2,
       "l14Pts": 217.8,
       "l7Pts": 212.9,
-      "adjL7Pts": 215.1,
+      "adjL7Pts": 214.9,
       "l3Pts": 214.0,
       "adjL3Pts": 214.8,
       "over228": 8,
       "games": 21,
-      "ptsScore": 221.1
+      "ptsScore": 221.0
     },
     {
       "team": "Orlando Magic",
@@ -389,9 +389,9 @@
       "l20Pts": 217.6,
       "l14Pts": 214.7,
       "l7Pts": 211.3,
-      "adjL7Pts": 213.3,
+      "adjL7Pts": 213.2,
       "l3Pts": 205.3,
-      "adjL3Pts": 208.5,
+      "adjL3Pts": 208.0,
       "over228": 6,
       "games": 20,
       "ptsScore": 216.7
@@ -404,7 +404,7 @@
       "l20Pts": 216.2,
       "l14Pts": 219.5,
       "l7Pts": 202.6,
-      "adjL7Pts": 203.5,
+      "adjL7Pts": 203.7,
       "l3Pts": 202.0,
       "adjL3Pts": 203.2,
       "over228": 7,
@@ -419,9 +419,9 @@
       "l20Pts": 216.2,
       "l14Pts": 215.6,
       "l7Pts": 220.7,
-      "adjL7Pts": 215.1,
+      "adjL7Pts": 215.3,
       "l3Pts": 232.3,
-      "adjL3Pts": 226.5,
+      "adjL3Pts": 226.8,
       "over228": 4,
       "games": 22,
       "ptsScore": 215.7
@@ -434,12 +434,12 @@
       "l20Pts": 212.6,
       "l14Pts": 216.6,
       "l7Pts": 219.4,
-      "adjL7Pts": 217.9,
+      "adjL7Pts": 218.1,
       "l3Pts": 218.7,
       "adjL3Pts": 221.0,
       "over228": 4,
       "games": 20,
-      "ptsScore": 213.7
+      "ptsScore": 213.8
     },
     {
       "team": "Boston Celtics",
@@ -449,9 +449,9 @@
       "l20Pts": 213.2,
       "l14Pts": 209.1,
       "l7Pts": 207.0,
-      "adjL7Pts": 209.2,
+      "adjL7Pts": 209.0,
       "l3Pts": 220.3,
-      "adjL3Pts": 225.7,
+      "adjL3Pts": 224.9,
       "over228": 6,
       "games": 22,
       "ptsScore": 212.5
@@ -466,9 +466,9 @@
       "l20Pace": 101.9,
       "l14Pace": 101.2,
       "l7Pace": 100.8,
-      "adjL7Pace": 100.7,
+      "adjL7Pace": 100.8,
       "l3Pace": 102.2,
-      "adjL3Pace": 100.8,
+      "adjL3Pace": 100.9,
       "games": 21,
       "paceScore": 101.7
     },
@@ -502,17 +502,17 @@
     },
     {
       "team": "Atlanta Hawks",
-      "avgPace": 101.8,
-      "homePace": 100.9,
+      "avgPace": 101.4,
+      "homePace": 100.1,
       "awayPace": 102.5,
-      "l20Pace": 101.4,
-      "l14Pace": 101.3,
-      "l7Pace": 97.7,
-      "adjL7Pace": 98.8,
-      "l3Pace": 98.7,
-      "adjL3Pace": 98.3,
-      "games": 21,
-      "paceScore": 101.3
+      "l20Pace": 101.1,
+      "l14Pace": 100.8,
+      "l7Pace": 96.2,
+      "adjL7Pace": 97.3,
+      "l3Pace": 97.1,
+      "adjL3Pace": 95.7,
+      "games": 22,
+      "paceScore": 100.8
     },
     {
       "team": "Minnesota Timberwolves",
@@ -536,9 +536,9 @@
       "l20Pace": 99.8,
       "l14Pace": 99.8,
       "l7Pace": 100.4,
-      "adjL7Pace": 99.6,
+      "adjL7Pace": 99.7,
       "l3Pace": 98.1,
-      "adjL3Pace": 95.5,
+      "adjL3Pace": 95.7,
       "games": 22,
       "paceScore": 100.0
     },
@@ -594,7 +594,7 @@
       "l7Pace": 101.0,
       "adjL7Pace": 101.1,
       "l3Pace": 97.8,
-      "adjL3Pace": 98.8,
+      "adjL3Pace": 98.9,
       "games": 20,
       "paceScore": 99.0
     },
@@ -615,15 +615,15 @@
     {
       "team": "Dallas Mavericks",
       "avgPace": 98.8,
-      "homePace": 97.9,
+      "homePace": 98.0,
       "awayPace": 99.8,
-      "l20Pace": 98.8,
-      "l14Pace": 98.6,
-      "l7Pace": 97.7,
-      "adjL7Pace": 98.4,
-      "l3Pace": 97.5,
-      "adjL3Pace": 99.5,
-      "games": 21,
+      "l20Pace": 98.6,
+      "l14Pace": 98.7,
+      "l7Pace": 97.9,
+      "adjL7Pace": 98.6,
+      "l3Pace": 98.2,
+      "adjL3Pace": 99.9,
+      "games": 22,
       "paceScore": 98.7
     },
     {
@@ -658,14 +658,14 @@
       "team": "San Antonio Spurs",
       "avgPace": 98.7,
       "homePace": 99.1,
-      "awayPace": 98.1,
+      "awayPace": 98.3,
       "l20Pace": 98.3,
-      "l14Pace": 97.7,
-      "l7Pace": 98.6,
-      "adjL7Pace": 98.5,
-      "l3Pace": 100.4,
-      "adjL3Pace": 101.6,
-      "games": 23,
+      "l14Pace": 97.4,
+      "l7Pace": 98.8,
+      "adjL7Pace": 99.2,
+      "l3Pace": 100.0,
+      "adjL3Pace": 100.3,
+      "games": 24,
       "paceScore": 98.4
     },
     {
@@ -739,20 +739,6 @@
       "paceScore": 97.9
     },
     {
-      "team": "Philadelphia 76ers",
-      "avgPace": 98.7,
-      "homePace": 98.9,
-      "awayPace": 98.4,
-      "l20Pace": 97.4,
-      "l14Pace": 97.7,
-      "l7Pace": 96.6,
-      "adjL7Pace": 96.2,
-      "l3Pace": 95.5,
-      "adjL3Pace": 96.5,
-      "games": 23,
-      "paceScore": 97.9
-    },
-    {
       "team": "Phoenix Suns",
       "avgPace": 98.1,
       "homePace": 98.2,
@@ -767,6 +753,20 @@
       "paceScore": 97.9
     },
     {
+      "team": "Philadelphia 76ers",
+      "avgPace": 98.5,
+      "homePace": 98.9,
+      "awayPace": 98.0,
+      "l20Pace": 97.2,
+      "l14Pace": 97.1,
+      "l7Pace": 95.6,
+      "adjL7Pace": 94.9,
+      "l3Pace": 95.7,
+      "adjL3Pace": 95.1,
+      "games": 24,
+      "paceScore": 97.5
+    },
+    {
       "team": "Memphis Grizzlies",
       "avgPace": 98.0,
       "homePace": 98.9,
@@ -774,11 +774,11 @@
       "l20Pace": 97.8,
       "l14Pace": 95.6,
       "l7Pace": 94.4,
-      "adjL7Pace": 94.7,
+      "adjL7Pace": 94.8,
       "l3Pace": 93.0,
       "adjL3Pace": 93.5,
       "games": 23,
-      "paceScore": 97.2
+      "paceScore": 97.3
     },
     {
       "team": "Detroit Pistons",
@@ -788,7 +788,7 @@
       "l20Pace": 97.3,
       "l14Pace": 97.1,
       "l7Pace": 94.3,
-      "adjL7Pace": 94.7,
+      "adjL7Pace": 94.8,
       "l3Pace": 94.0,
       "adjL3Pace": 95.0,
       "games": 21,
@@ -818,7 +818,7 @@
       "l7Pace": 95.9,
       "adjL7Pace": 96.0,
       "l3Pace": 94.6,
-      "adjL3Pace": 95.1,
+      "adjL3Pace": 95.2,
       "games": 22,
       "paceScore": 96.3
     },
@@ -830,7 +830,7 @@
       "l20Pace": 96.7,
       "l14Pace": 95.5,
       "l7Pace": 92.8,
-      "adjL7Pace": 93.3,
+      "adjL7Pace": 93.4,
       "l3Pace": 91.5,
       "adjL3Pace": 92.0,
       "games": 20,
@@ -844,7 +844,7 @@
       "l20Pace": 95.8,
       "l14Pace": 94.6,
       "l7Pace": 95.5,
-      "adjL7Pace": 95.8,
+      "adjL7Pace": 95.9,
       "l3Pace": 97.6,
       "adjL3Pace": 99.1,
       "games": 22,
@@ -858,9 +858,9 @@
       "l20Pace": 95.5,
       "l14Pace": 95.0,
       "l7Pace": 97.5,
-      "adjL7Pace": 95.5,
+      "adjL7Pace": 95.6,
       "l3Pace": 98.9,
-      "adjL3Pace": 96.4,
+      "adjL3Pace": 96.6,
       "games": 22,
       "paceScore": 95.5
     },
@@ -872,7 +872,7 @@
       "l20Pace": 94.6,
       "l14Pace": 93.9,
       "l7Pace": 93.6,
-      "adjL7Pace": 93.2,
+      "adjL7Pace": 93.3,
       "l3Pace": 92.2,
       "adjL3Pace": 93.4,
       "games": 20,
@@ -881,6 +881,18 @@
   ],
   "detailData": {
     "Atlanta Hawks": [
+      {
+        "date": "2026-12-05",
+        "matchup": "ATL vs. PHI",
+        "wl": "W",
+        "pts": 107,
+        "total": 205.0,
+        "oppAvg": 224.2,
+        "adjTotal": 206.2,
+        "pace": 93.5,
+        "oppPace": 98.5,
+        "adjPace": 93.8
+      },
       {
         "date": "2026-12-03",
         "matchup": "ATL vs. IND",
@@ -952,18 +964,6 @@
         "pace": 94.3,
         "oppPace": 94.6,
         "adjPace": 98.5
-      },
-      {
-        "date": "2026-11-19",
-        "matchup": "ATL @ OKC",
-        "wl": "W",
-        "pts": 117,
-        "total": 229.0,
-        "oppAvg": 223.4,
-        "adjTotal": 231.0,
-        "pace": 104.0,
-        "oppPace": 98.3,
-        "adjPace": 104.5
       }
     ],
     "Boston Celtics": [
@@ -985,8 +985,8 @@
         "wl": "W",
         "pts": 125,
         "total": 226.0,
-        "oppAvg": 223.4,
-        "adjTotal": 228.0,
+        "oppAvg": 224.7,
+        "adjTotal": 226.7,
         "pace": 99.6,
         "oppPace": 98.8,
         "adjPace": 99.6
@@ -997,8 +997,8 @@
         "wl": "L",
         "pts": 105,
         "total": 231.0,
-        "oppAvg": 224.1,
-        "adjTotal": 232.3,
+        "oppAvg": 225.2,
+        "adjTotal": 231.2,
         "pace": 100.4,
         "oppPace": 98.7,
         "adjPace": 100.5
@@ -1009,11 +1009,11 @@
         "wl": "L",
         "pts": 86,
         "total": 173.0,
-        "oppAvg": 227.6,
-        "adjTotal": 170.8,
+        "oppAvg": 226.5,
+        "adjTotal": 171.9,
         "pace": 92.2,
-        "oppPace": 101.8,
-        "adjPace": 89.2
+        "oppPace": 101.4,
+        "adjPace": 89.6
       },
       {
         "date": "2026-11-25",
@@ -1205,11 +1205,11 @@
         "wl": "L",
         "pts": 97,
         "total": 208.0,
-        "oppAvg": 227.6,
-        "adjTotal": 205.8,
+        "oppAvg": 226.5,
+        "adjTotal": 206.9,
         "pace": 94.3,
-        "oppPace": 101.8,
-        "adjPace": 91.3
+        "oppPace": 101.4,
+        "adjPace": 91.7
       },
       {
         "date": "2026-11-18",
@@ -1398,6 +1398,18 @@
     ],
     "Dallas Mavericks": [
       {
+        "date": "2026-12-05",
+        "matchup": "DAL vs. SA",
+        "wl": "L",
+        "pts": 122,
+        "total": 251.0,
+        "oppAvg": 225.2,
+        "adjTotal": 251.2,
+        "pace": 99.4,
+        "oppPace": 98.7,
+        "adjPace": 99.5
+      },
+      {
         "date": "2026-12-03",
         "matchup": "DAL vs. ORL",
         "wl": "L",
@@ -1468,18 +1480,6 @@
         "pace": 93.5,
         "oppPace": 99.0,
         "adjPace": 93.3
-      },
-      {
-        "date": "2026-11-19",
-        "matchup": "DAL vs. GS",
-        "wl": "W",
-        "pts": 116,
-        "total": 210.0,
-        "oppAvg": 222.7,
-        "adjTotal": 212.7,
-        "pace": 97.6,
-        "oppPace": 98.1,
-        "adjPace": 98.3
       }
     ],
     "Denver Nuggets": [
@@ -1489,11 +1489,11 @@
         "wl": "L",
         "pts": 103,
         "total": 222.0,
-        "oppAvg": 225.0,
-        "adjTotal": 222.4,
+        "oppAvg": 224.2,
+        "adjTotal": 223.2,
         "pace": 98.6,
-        "oppPace": 98.7,
-        "adjPace": 98.7
+        "oppPace": 98.5,
+        "adjPace": 98.9
       },
       {
         "date": "2026-12-01",
@@ -1537,8 +1537,8 @@
         "wl": "L",
         "pts": 101,
         "total": 221.0,
-        "oppAvg": 223.4,
-        "adjTotal": 223.0,
+        "oppAvg": 224.7,
+        "adjTotal": 221.7,
         "pace": 100.4,
         "oppPace": 98.8,
         "adjPace": 100.4
@@ -1635,11 +1635,11 @@
         "wl": "L",
         "pts": 97,
         "total": 204.0,
-        "oppAvg": 227.6,
-        "adjTotal": 201.8,
+        "oppAvg": 226.5,
+        "adjTotal": 202.9,
         "pace": 97.4,
-        "oppPace": 101.8,
-        "adjPace": 94.4
+        "oppPace": 101.4,
+        "adjPace": 94.8
       },
       {
         "date": "2026-11-21",
@@ -1733,8 +1733,8 @@
         "wl": "L",
         "pts": 94,
         "total": 210.0,
-        "oppAvg": 223.4,
-        "adjTotal": 212.0,
+        "oppAvg": 224.7,
+        "adjTotal": 210.7,
         "pace": 97.6,
         "oppPace": 98.8,
         "adjPace": 97.6
@@ -1771,11 +1771,11 @@
         "wl": "W",
         "pts": 131,
         "total": 224.0,
-        "oppAvg": 225.0,
-        "adjTotal": 224.4,
+        "oppAvg": 224.2,
+        "adjTotal": 225.2,
         "pace": 92.9,
-        "oppPace": 98.7,
-        "adjPace": 93.0
+        "oppPace": 98.5,
+        "adjPace": 93.2
       },
       {
         "date": "2026-11-26",
@@ -1833,11 +1833,11 @@
         "wl": "W",
         "pts": 127,
         "total": 246.0,
-        "oppAvg": 227.6,
-        "adjTotal": 243.8,
+        "oppAvg": 226.5,
+        "adjTotal": 244.9,
         "pace": 100.3,
-        "oppPace": 101.8,
-        "adjPace": 97.3
+        "oppPace": 101.4,
+        "adjPace": 97.7
       },
       {
         "date": "2026-12-02",
@@ -1869,11 +1869,11 @@
         "wl": "L",
         "pts": 87,
         "total": 198.0,
-        "oppAvg": 225.0,
-        "adjTotal": 198.4,
+        "oppAvg": 224.2,
+        "adjTotal": 199.2,
         "pace": 99.2,
-        "oppPace": 98.7,
-        "adjPace": 99.3
+        "oppPace": 98.5,
+        "adjPace": 99.5
       },
       {
         "date": "2026-11-24",
@@ -1991,8 +1991,8 @@
         "wl": "L",
         "pts": 100,
         "total": 210.0,
-        "oppAvg": 223.4,
-        "adjTotal": 212.0,
+        "oppAvg": 224.7,
+        "adjTotal": 210.7,
         "pace": 93.5,
         "oppPace": 98.8,
         "adjPace": 93.5
@@ -2041,8 +2041,8 @@
         "wl": "L",
         "pts": 96,
         "total": 195.0,
-        "oppAvg": 224.1,
-        "adjTotal": 196.3,
+        "oppAvg": 225.2,
+        "adjTotal": 195.2,
         "pace": 97.1,
         "oppPace": 98.7,
         "adjPace": 97.2
@@ -2103,11 +2103,11 @@
         "wl": "L",
         "pts": 97,
         "total": 200.0,
-        "oppAvg": 225.0,
-        "adjTotal": 200.4,
+        "oppAvg": 224.2,
+        "adjTotal": 201.2,
         "pace": 94.9,
-        "oppPace": 98.7,
-        "adjPace": 95.0
+        "oppPace": 98.5,
+        "adjPace": 95.2
       },
       {
         "date": "2026-11-29",
@@ -2189,11 +2189,11 @@
         "wl": "W",
         "pts": 105,
         "total": 205.0,
-        "oppAvg": 227.6,
-        "adjTotal": 202.8,
+        "oppAvg": 226.5,
+        "adjTotal": 203.9,
         "pace": 97.5,
-        "oppPace": 101.8,
-        "adjPace": 94.5
+        "oppPace": 101.4,
+        "adjPace": 94.9
       },
       {
         "date": "2026-11-29",
@@ -2225,11 +2225,11 @@
         "wl": "L",
         "pts": 104,
         "total": 215.0,
-        "oppAvg": 225.0,
-        "adjTotal": 215.4,
+        "oppAvg": 224.2,
+        "adjTotal": 216.2,
         "pace": 94.6,
-        "oppPace": 98.7,
-        "adjPace": 94.7
+        "oppPace": 98.5,
+        "adjPace": 94.9
       },
       {
         "date": "2026-11-22",
@@ -2275,8 +2275,8 @@
         "wl": "W",
         "pts": 132,
         "total": 257.0,
-        "oppAvg": 224.1,
-        "adjTotal": 258.3,
+        "oppAvg": 225.2,
+        "adjTotal": 257.2,
         "pace": 101.6,
         "oppPace": 98.7,
         "adjPace": 101.7
@@ -2335,11 +2335,11 @@
         "wl": "L",
         "pts": 129,
         "total": 261.0,
-        "oppAvg": 225.0,
-        "adjTotal": 261.4,
+        "oppAvg": 224.2,
+        "adjTotal": 262.2,
         "pace": 100.2,
-        "oppPace": 98.7,
-        "adjPace": 100.3
+        "oppPace": 98.5,
+        "adjPace": 100.5
       }
     ],
     "Minnesota Timberwolves": [
@@ -2495,8 +2495,8 @@
         "wl": "L",
         "pts": 91,
         "total": 205.0,
-        "oppAvg": 224.1,
-        "adjTotal": 206.3,
+        "oppAvg": 225.2,
+        "adjTotal": 205.2,
         "pace": 97.9,
         "oppPace": 98.7,
         "adjPace": 98.0
@@ -2545,11 +2545,11 @@
         "wl": "L",
         "pts": 108,
         "total": 240.0,
-        "oppAvg": 227.6,
-        "adjTotal": 237.8,
+        "oppAvg": 226.5,
+        "adjTotal": 238.9,
         "pace": 98.4,
-        "oppPace": 101.8,
-        "adjPace": 95.4
+        "oppPace": 101.4,
+        "adjPace": 95.8
       },
       {
         "date": "2026-11-28",
@@ -2693,8 +2693,8 @@
         "wl": "W",
         "pts": 104,
         "total": 200.0,
-        "oppAvg": 223.4,
-        "adjTotal": 202.0,
+        "oppAvg": 224.7,
+        "adjTotal": 200.7,
         "pace": 95.5,
         "oppPace": 98.8,
         "adjPace": 95.5
@@ -2765,14 +2765,26 @@
         "wl": "L",
         "pts": 116,
         "total": 237.0,
-        "oppAvg": 225.0,
-        "adjTotal": 237.4,
+        "oppAvg": 224.2,
+        "adjTotal": 238.2,
         "pace": 93.9,
-        "oppPace": 98.7,
-        "adjPace": 94.0
+        "oppPace": 98.5,
+        "adjPace": 94.2
       }
     ],
     "Philadelphia 76ers": [
+      {
+        "date": "2026-12-05",
+        "matchup": "PHI @ ATL",
+        "wl": "L",
+        "pts": 98,
+        "total": 205.0,
+        "oppAvg": 226.5,
+        "adjTotal": 203.9,
+        "pace": 93.5,
+        "oppPace": 101.4,
+        "adjPace": 90.9
+      },
       {
         "date": "2026-12-03",
         "matchup": "PHI vs. DEN",
@@ -2844,18 +2856,6 @@
         "pace": 95.8,
         "oppPace": 99.6,
         "adjPace": 95.0
-      },
-      {
-        "date": "2026-11-21",
-        "matchup": "PHI vs. MIL",
-        "wl": "W",
-        "pts": 132,
-        "total": 261.0,
-        "oppAvg": 229.2,
-        "adjTotal": 257.2,
-        "pace": 100.2,
-        "oppPace": 99.5,
-        "adjPace": 99.5
       }
     ],
     "Phoenix Suns": [
@@ -2901,8 +2901,8 @@
         "wl": "L",
         "pts": 109,
         "total": 222.0,
-        "oppAvg": 223.4,
-        "adjTotal": 224.0,
+        "oppAvg": 224.7,
+        "adjTotal": 222.7,
         "pace": 97.5,
         "oppPace": 98.8,
         "adjPace": 97.5
@@ -2999,8 +2999,8 @@
         "wl": "W",
         "pts": 116,
         "total": 227.0,
-        "oppAvg": 224.1,
-        "adjTotal": 228.3,
+        "oppAvg": 225.2,
+        "adjTotal": 227.2,
         "pace": 99.8,
         "oppPace": 98.7,
         "adjPace": 99.9
@@ -3011,11 +3011,11 @@
         "wl": "W",
         "pts": 128,
         "total": 239.0,
-        "oppAvg": 225.0,
-        "adjTotal": 239.4,
+        "oppAvg": 224.2,
+        "adjTotal": 240.2,
         "pace": 95.8,
-        "oppPace": 98.7,
-        "adjPace": 95.9
+        "oppPace": 98.5,
+        "adjPace": 96.1
       },
       {
         "date": "2026-11-22",
@@ -3085,8 +3085,8 @@
         "wl": "L",
         "pts": 107,
         "total": 230.0,
-        "oppAvg": 224.1,
-        "adjTotal": 231.3,
+        "oppAvg": 225.2,
+        "adjTotal": 230.2,
         "pace": 94.0,
         "oppPace": 98.7,
         "adjPace": 94.1
@@ -3117,6 +3117,18 @@
       }
     ],
     "San Antonio Spurs": [
+      {
+        "date": "2026-12-05",
+        "matchup": "SA @ DAL",
+        "wl": "W",
+        "pts": 129,
+        "total": 251.0,
+        "oppAvg": 224.7,
+        "adjTotal": 251.7,
+        "pace": 99.4,
+        "oppPace": 98.8,
+        "adjPace": 99.4
+      },
       {
         "date": "2026-12-03",
         "matchup": "SA vs. TOR",
@@ -3188,18 +3200,6 @@
         "pace": 94.0,
         "oppPace": 98.9,
         "adjPace": 93.9
-      },
-      {
-        "date": "2026-11-22",
-        "matchup": "SA vs. NO",
-        "wl": "W",
-        "pts": 114,
-        "total": 205.0,
-        "oppAvg": 235.0,
-        "adjTotal": 195.4,
-        "pace": 97.9,
-        "oppPace": 102.2,
-        "adjPace": 94.5
       }
     ],
     "Toronto Raptors": [
@@ -3209,8 +3209,8 @@
         "wl": "L",
         "pts": 109,
         "total": 229.0,
-        "oppAvg": 224.1,
-        "adjTotal": 230.3,
+        "oppAvg": 225.2,
+        "adjTotal": 229.2,
         "pace": 99.1,
         "oppPace": 98.7,
         "adjPace": 99.2
@@ -3355,8 +3355,8 @@
         "wl": "L",
         "pts": 114,
         "total": 230.0,
-        "oppAvg": 223.4,
-        "adjTotal": 232.0,
+        "oppAvg": 224.7,
+        "adjTotal": 230.7,
         "pace": 99.5,
         "oppPace": 98.8,
         "adjPace": 99.5
@@ -3469,32 +3469,32 @@
     "Atlanta Hawks": {
       "season": {
         "ortg": 113.3,
-        "drtg": 110.3,
-        "net": 3.0,
+        "drtg": 110.0,
+        "net": 3.3,
         "adj_ortg": 112.5,
-        "adj_drtg": 110.3,
-        "adj_net": 2.2,
-        "pace": 101.8,
-        "games": 21
+        "adj_drtg": 109.9,
+        "adj_net": 2.6,
+        "pace": 101.4,
+        "games": 22
       },
       "l14": {
-        "ortg": 113.3,
-        "drtg": 109.2,
-        "net": 4.1,
-        "adj_ortg": 112.6,
+        "ortg": 113.9,
+        "drtg": 109.3,
+        "net": 4.6,
+        "adj_ortg": 113.3,
         "adj_drtg": 109.9,
-        "adj_net": 2.7,
-        "pace": 101.3,
+        "adj_net": 3.4,
+        "pace": 100.8,
         "games": 14
       },
       "l7": {
-        "ortg": 113.0,
-        "drtg": 107.0,
-        "net": 6.0,
-        "adj_ortg": 114.8,
-        "adj_drtg": 107.3,
-        "adj_net": 7.5,
-        "pace": 97.7,
+        "ortg": 113.3,
+        "drtg": 106.6,
+        "net": 6.7,
+        "adj_ortg": 115.1,
+        "adj_drtg": 106.9,
+        "adj_net": 8.2,
+        "pace": 96.2,
         "games": 7
       }
     },
@@ -3504,8 +3504,8 @@
         "drtg": 107.5,
         "net": 8.5,
         "adj_ortg": 115.0,
-        "adj_drtg": 108.5,
-        "adj_net": 6.5,
+        "adj_drtg": 108.4,
+        "adj_net": 6.6,
         "pace": 95.8,
         "games": 22
       },
@@ -3513,8 +3513,8 @@
         "ortg": 115.5,
         "drtg": 105.6,
         "net": 9.9,
-        "adj_ortg": 114.7,
-        "adj_drtg": 107.1,
+        "adj_ortg": 114.6,
+        "adj_drtg": 107.0,
         "adj_net": 7.6,
         "pace": 94.6,
         "games": 14
@@ -3523,8 +3523,8 @@
         "ortg": 109.9,
         "drtg": 106.8,
         "net": 3.1,
-        "adj_ortg": 109.6,
-        "adj_drtg": 108.6,
+        "adj_ortg": 109.5,
+        "adj_drtg": 108.5,
         "adj_net": 1.0,
         "pace": 95.5,
         "games": 7
@@ -3536,8 +3536,8 @@
         "drtg": 120.2,
         "net": -7.8,
         "adj_ortg": 112.8,
-        "adj_drtg": 121.1,
-        "adj_net": -8.3,
+        "adj_drtg": 121.0,
+        "adj_net": -8.2,
         "pace": 98.3,
         "games": 21
       },
@@ -3578,8 +3578,8 @@
         "drtg": 119.5,
         "net": -8.3,
         "adj_ortg": 111.2,
-        "adj_drtg": 118.9,
-        "adj_net": -7.7,
+        "adj_drtg": 119.0,
+        "adj_net": -7.8,
         "pace": 93.9,
         "games": 14
       },
@@ -3609,9 +3609,9 @@
         "ortg": 116.8,
         "drtg": 117.0,
         "net": -0.2,
-        "adj_ortg": 116.9,
+        "adj_ortg": 116.8,
         "adj_drtg": 116.6,
-        "adj_net": 0.3,
+        "adj_net": 0.2,
         "pace": 100.4,
         "games": 14
       },
@@ -3660,33 +3660,33 @@
     },
     "Dallas Mavericks": {
       "season": {
-        "ortg": 112.8,
-        "drtg": 113.3,
-        "net": -0.5,
-        "adj_ortg": 113.3,
-        "adj_drtg": 112.8,
-        "adj_net": 0.5,
+        "ortg": 113.3,
+        "drtg": 114.1,
+        "net": -0.8,
+        "adj_ortg": 114.0,
+        "adj_drtg": 113.4,
+        "adj_net": 0.6,
         "pace": 98.8,
-        "games": 21
+        "games": 22
       },
       "l14": {
-        "ortg": 112.6,
-        "drtg": 113.3,
-        "net": -0.7,
-        "adj_ortg": 113.3,
-        "adj_drtg": 113.7,
-        "adj_net": -0.4,
-        "pace": 98.6,
+        "ortg": 113.3,
+        "drtg": 114.5,
+        "net": -1.2,
+        "adj_ortg": 113.9,
+        "adj_drtg": 114.9,
+        "adj_net": -1.0,
+        "pace": 98.7,
         "games": 14
       },
       "l7": {
-        "ortg": 112.9,
-        "drtg": 109.3,
-        "net": 3.6,
-        "adj_ortg": 112.8,
-        "adj_drtg": 110.5,
-        "adj_net": 2.3,
-        "pace": 97.7,
+        "ortg": 113.5,
+        "drtg": 114.1,
+        "net": -0.6,
+        "adj_ortg": 114.2,
+        "adj_drtg": 114.4,
+        "adj_net": -0.2,
+        "pace": 97.9,
         "games": 7
       }
     },
@@ -3695,9 +3695,9 @@
         "ortg": 115.5,
         "drtg": 116.6,
         "net": -1.1,
-        "adj_ortg": 115.6,
+        "adj_ortg": 115.5,
         "adj_drtg": 115.8,
-        "adj_net": -0.2,
+        "adj_net": -0.3,
         "pace": 98.8,
         "games": 20
       },
@@ -3715,9 +3715,9 @@
         "ortg": 114.9,
         "drtg": 119.5,
         "net": -4.6,
-        "adj_ortg": 115.3,
+        "adj_ortg": 115.2,
         "adj_drtg": 118.9,
-        "adj_net": -3.6,
+        "adj_net": -3.7,
         "pace": 101.0,
         "games": 7
       }
@@ -3769,8 +3769,8 @@
         "ortg": 109.9,
         "drtg": 112.7,
         "net": -2.8,
-        "adj_ortg": 109.9,
-        "adj_drtg": 112.6,
+        "adj_ortg": 109.8,
+        "adj_drtg": 112.5,
         "adj_net": -2.7,
         "pace": 97.8,
         "games": 14
@@ -3779,8 +3779,8 @@
         "ortg": 106.7,
         "drtg": 114.7,
         "net": -8.0,
-        "adj_ortg": 107.2,
-        "adj_drtg": 115.8,
+        "adj_ortg": 107.1,
+        "adj_drtg": 115.7,
         "adj_net": -8.6,
         "pace": 96.1,
         "games": 7
@@ -3791,8 +3791,8 @@
         "ortg": 122.5,
         "drtg": 113.0,
         "net": 9.5,
-        "adj_ortg": 123.0,
-        "adj_drtg": 113.0,
+        "adj_ortg": 122.9,
+        "adj_drtg": 112.9,
         "adj_net": 10.0,
         "pace": 96.5,
         "games": 22
@@ -3856,8 +3856,8 @@
         "drtg": 116.6,
         "net": -5.9,
         "adj_ortg": 111.1,
-        "adj_drtg": 116.1,
-        "adj_net": -5.0,
+        "adj_drtg": 116.0,
+        "adj_net": -4.9,
         "pace": 99.0,
         "games": 21
       },
@@ -3865,8 +3865,8 @@
         "ortg": 112.1,
         "drtg": 117.2,
         "net": -5.1,
-        "adj_ortg": 112.4,
-        "adj_drtg": 116.8,
+        "adj_ortg": 112.3,
+        "adj_drtg": 116.7,
         "adj_net": -4.4,
         "pace": 98.4,
         "games": 14
@@ -3875,8 +3875,8 @@
         "ortg": 109.2,
         "drtg": 114.4,
         "net": -5.2,
-        "adj_ortg": 110.1,
-        "adj_drtg": 112.9,
+        "adj_ortg": 110.0,
+        "adj_drtg": 112.8,
         "adj_net": -2.8,
         "pace": 96.0,
         "games": 7
@@ -3898,8 +3898,8 @@
         "drtg": 112.0,
         "net": 4.9,
         "adj_ortg": 116.5,
-        "adj_drtg": 113.1,
-        "adj_net": 3.4,
+        "adj_drtg": 113.0,
+        "adj_net": 3.5,
         "pace": 97.9,
         "games": 14
       },
@@ -3907,8 +3907,8 @@
         "ortg": 111.0,
         "drtg": 109.3,
         "net": 1.7,
-        "adj_ortg": 110.6,
-        "adj_drtg": 109.6,
+        "adj_ortg": 110.5,
+        "adj_drtg": 109.5,
         "adj_net": 1.0,
         "pace": 95.9,
         "games": 7
@@ -3962,8 +3962,8 @@
         "drtg": 113.0,
         "net": 4.9,
         "adj_ortg": 117.3,
-        "adj_drtg": 113.4,
-        "adj_net": 3.9,
+        "adj_drtg": 113.5,
+        "adj_net": 3.8,
         "pace": 101.2,
         "games": 14
       },
@@ -3972,8 +3972,8 @@
         "drtg": 113.2,
         "net": 3.8,
         "adj_ortg": 116.6,
-        "adj_drtg": 113.4,
-        "adj_net": 3.2,
+        "adj_drtg": 113.5,
+        "adj_net": 3.1,
         "pace": 100.8,
         "games": 7
       }
@@ -4003,9 +4003,9 @@
         "ortg": 116.6,
         "drtg": 115.7,
         "net": 0.9,
-        "adj_ortg": 118.2,
+        "adj_ortg": 118.1,
         "adj_drtg": 114.6,
-        "adj_net": 3.6,
+        "adj_net": 3.5,
         "pace": 98.6,
         "games": 7
       }
@@ -4015,9 +4015,9 @@
         "ortg": 115.6,
         "drtg": 106.0,
         "net": 9.6,
-        "adj_ortg": 115.3,
+        "adj_ortg": 115.2,
         "adj_drtg": 105.7,
-        "adj_net": 9.6,
+        "adj_net": 9.5,
         "pace": 100.4,
         "games": 23
       },
@@ -4057,8 +4057,8 @@
         "ortg": 110.4,
         "drtg": 122.2,
         "net": -11.8,
-        "adj_ortg": 110.4,
-        "adj_drtg": 122.0,
+        "adj_ortg": 110.3,
+        "adj_drtg": 121.9,
         "adj_net": -11.6,
         "pace": 99.9,
         "games": 14
@@ -4067,9 +4067,9 @@
         "ortg": 110.3,
         "drtg": 115.0,
         "net": -4.7,
-        "adj_ortg": 110.6,
+        "adj_ortg": 110.5,
         "adj_drtg": 114.5,
-        "adj_net": -3.9,
+        "adj_net": -4.0,
         "pace": 101.0,
         "games": 7
       }
@@ -4111,9 +4111,9 @@
         "ortg": 114.6,
         "drtg": 112.7,
         "net": 1.9,
-        "adj_ortg": 113.8,
+        "adj_ortg": 113.7,
         "adj_drtg": 112.4,
-        "adj_net": 1.4,
+        "adj_net": 1.3,
         "pace": 98.3,
         "games": 22
       },
@@ -4153,9 +4153,9 @@
         "ortg": 112.7,
         "drtg": 112.0,
         "net": 0.7,
-        "adj_ortg": 111.9,
+        "adj_ortg": 111.8,
         "adj_drtg": 113.6,
-        "adj_net": -1.7,
+        "adj_net": -1.8,
         "pace": 95.5,
         "games": 14
       },
@@ -4163,42 +4163,42 @@
         "ortg": 113.7,
         "drtg": 113.9,
         "net": -0.2,
-        "adj_ortg": 113.6,
+        "adj_ortg": 113.5,
         "adj_drtg": 114.8,
-        "adj_net": -1.2,
+        "adj_net": -1.3,
         "pace": 92.8,
         "games": 7
       }
     },
     "Philadelphia 76ers": {
       "season": {
-        "ortg": 115.1,
+        "ortg": 114.7,
         "drtg": 113.0,
-        "net": 2.1,
-        "adj_ortg": 114.8,
-        "adj_drtg": 112.7,
-        "adj_net": 2.1,
-        "pace": 98.7,
-        "games": 23
+        "net": 1.7,
+        "adj_ortg": 114.5,
+        "adj_drtg": 112.8,
+        "adj_net": 1.7,
+        "pace": 98.5,
+        "games": 24
       },
       "l14": {
-        "ortg": 117.9,
-        "drtg": 118.2,
-        "net": -0.3,
-        "adj_ortg": 117.2,
-        "adj_drtg": 117.2,
-        "adj_net": 0.0,
-        "pace": 97.7,
+        "ortg": 118.9,
+        "drtg": 118.1,
+        "net": 0.8,
+        "adj_ortg": 118.7,
+        "adj_drtg": 117.4,
+        "adj_net": 1.3,
+        "pace": 97.1,
         "games": 14
       },
       "l7": {
-        "ortg": 115.4,
-        "drtg": 115.2,
-        "net": 0.2,
-        "adj_ortg": 115.1,
-        "adj_drtg": 113.1,
-        "adj_net": 2.0,
-        "pace": 96.6,
+        "ortg": 111.4,
+        "drtg": 113.1,
+        "net": -1.7,
+        "adj_ortg": 112.5,
+        "adj_drtg": 110.7,
+        "adj_net": 1.8,
+        "pace": 95.6,
         "games": 7
       }
     },
@@ -4207,8 +4207,8 @@
         "ortg": 114.5,
         "drtg": 115.8,
         "net": -1.3,
-        "adj_ortg": 114.0,
-        "adj_drtg": 116.3,
+        "adj_ortg": 113.9,
+        "adj_drtg": 116.2,
         "adj_net": -2.3,
         "pace": 98.1,
         "games": 21
@@ -4217,8 +4217,8 @@
         "ortg": 114.5,
         "drtg": 112.6,
         "net": 1.9,
-        "adj_ortg": 113.2,
-        "adj_drtg": 113.5,
+        "adj_ortg": 113.1,
+        "adj_drtg": 113.4,
         "adj_net": -0.3,
         "pace": 97.4,
         "games": 14
@@ -4227,8 +4227,8 @@
         "ortg": 111.9,
         "drtg": 112.5,
         "net": -0.6,
-        "adj_ortg": 110.1,
-        "adj_drtg": 114.8,
+        "adj_ortg": 110.0,
+        "adj_drtg": 114.7,
         "adj_net": -4.7,
         "pace": 97.3,
         "games": 7
@@ -4249,9 +4249,9 @@
         "ortg": 113.8,
         "drtg": 108.9,
         "net": 4.9,
-        "adj_ortg": 115.7,
+        "adj_ortg": 115.6,
         "adj_drtg": 109.0,
-        "adj_net": 6.7,
+        "adj_net": 6.6,
         "pace": 99.2,
         "games": 14
       },
@@ -4259,9 +4259,9 @@
         "ortg": 115.3,
         "drtg": 108.6,
         "net": 6.7,
-        "adj_ortg": 117.3,
+        "adj_ortg": 117.2,
         "adj_drtg": 108.7,
-        "adj_net": 8.6,
+        "adj_net": 8.5,
         "pace": 97.9,
         "games": 7
       }
@@ -4271,9 +4271,9 @@
         "ortg": 107.4,
         "drtg": 120.5,
         "net": -13.1,
-        "adj_ortg": 109.0,
+        "adj_ortg": 108.9,
         "adj_drtg": 118.8,
-        "adj_net": -9.8,
+        "adj_net": -9.9,
         "pace": 98.9,
         "games": 21
       },
@@ -4281,8 +4281,8 @@
         "ortg": 107.4,
         "drtg": 120.2,
         "net": -12.8,
-        "adj_ortg": 109.2,
-        "adj_drtg": 118.5,
+        "adj_ortg": 109.1,
+        "adj_drtg": 118.4,
         "adj_net": -9.3,
         "pace": 97.0,
         "games": 14
@@ -4291,8 +4291,8 @@
         "ortg": 106.8,
         "drtg": 118.2,
         "net": -11.4,
-        "adj_ortg": 109.0,
-        "adj_drtg": 116.7,
+        "adj_ortg": 108.9,
+        "adj_drtg": 116.6,
         "adj_net": -7.7,
         "pace": 96.6,
         "games": 7
@@ -4300,33 +4300,33 @@
     },
     "San Antonio Spurs": {
       "season": {
-        "ortg": 118.9,
-        "drtg": 108.2,
-        "net": 10.7,
-        "adj_ortg": 118.6,
-        "adj_drtg": 109.2,
-        "adj_net": 9.4,
+        "ortg": 119.3,
+        "drtg": 108.8,
+        "net": 10.5,
+        "adj_ortg": 118.9,
+        "adj_drtg": 109.8,
+        "adj_net": 9.1,
         "pace": 98.7,
-        "games": 23
+        "games": 24
       },
       "l14": {
-        "ortg": 119.8,
-        "drtg": 108.0,
-        "net": 11.8,
-        "adj_ortg": 119.5,
-        "adj_drtg": 108.6,
-        "adj_net": 10.9,
-        "pace": 97.7,
+        "ortg": 120.5,
+        "drtg": 109.8,
+        "net": 10.7,
+        "adj_ortg": 119.9,
+        "adj_drtg": 110.6,
+        "adj_net": 9.3,
+        "pace": 97.4,
         "games": 14
       },
       "l7": {
-        "ortg": 118.6,
-        "drtg": 109.6,
-        "net": 9.0,
-        "adj_ortg": 117.9,
-        "adj_drtg": 109.8,
-        "adj_net": 8.1,
-        "pace": 98.6,
+        "ortg": 120.5,
+        "drtg": 113.8,
+        "net": 6.7,
+        "adj_ortg": 120.4,
+        "adj_drtg": 113.8,
+        "adj_net": 6.6,
+        "pace": 98.8,
         "games": 7
       }
     },
@@ -4356,8 +4356,8 @@
         "drtg": 115.5,
         "net": 2.2,
         "adj_ortg": 116.9,
-        "adj_drtg": 114.4,
-        "adj_net": 2.5,
+        "adj_drtg": 114.3,
+        "adj_net": 2.6,
         "pace": 94.7,
         "games": 7
       }
@@ -4367,9 +4367,9 @@
         "ortg": 108.4,
         "drtg": 115.1,
         "net": -6.7,
-        "adj_ortg": 109.6,
-        "adj_drtg": 113.2,
-        "adj_net": -3.6,
+        "adj_ortg": 109.4,
+        "adj_drtg": 113.1,
+        "adj_net": -3.7,
         "pace": 99.9,
         "games": 23
       },
@@ -4377,9 +4377,9 @@
         "ortg": 111.1,
         "drtg": 114.9,
         "net": -3.8,
-        "adj_ortg": 112.1,
+        "adj_ortg": 112.0,
         "adj_drtg": 113.2,
-        "adj_net": -1.1,
+        "adj_net": -1.2,
         "pace": 98.3,
         "games": 14
       },
@@ -4387,9 +4387,9 @@
         "ortg": 108.9,
         "drtg": 114.4,
         "net": -5.5,
-        "adj_ortg": 108.9,
+        "adj_ortg": 108.8,
         "adj_drtg": 113.3,
-        "adj_net": -4.4,
+        "adj_net": -4.5,
         "pace": 98.5,
         "games": 7
       }
@@ -4500,11 +4500,11 @@
         "fta_foul_ratio": 1.102
       },
       {
-        "stretch": "301-325",
-        "games": 25,
-        "fouls_per_game": 41.8,
-        "fta_per_game": 47.8,
-        "fta_foul_ratio": 1.144
+        "stretch": "301-327",
+        "games": 27,
+        "fouls_per_game": 41.59,
+        "fta_per_game": 47.81,
+        "fta_foul_ratio": 1.15
       }
     ],
     "games": [
@@ -6457,38 +6457,50 @@
         "date": "2026-12-04",
         "total_pf": 46,
         "total_fta": 62
+      },
+      {
+        "game_id": "401909450",
+        "date": "2026-12-05",
+        "total_pf": 37,
+        "total_fta": 44
+      },
+      {
+        "game_id": "401909451",
+        "date": "2026-12-05",
+        "total_pf": 41,
+        "total_fta": 52
       }
     ]
   },
   "fourFactors": [
     {
       "team": "San Antonio Spurs",
-      "games": 23,
-      "net": 10.7,
-      "ortg": 118.9,
-      "drtg": 108.2,
+      "games": 24,
+      "net": 10.5,
+      "ortg": 119.3,
+      "drtg": 108.8,
       "off": {
-        "efg": 54.0,
+        "efg": 54.2,
         "fg3": 34.3,
-        "fg3r": 41.7,
-        "fg2": 55.7,
-        "tov": 11.5,
-        "oreb": 27.9,
-        "ftr": 22.3
+        "fg3r": 41.6,
+        "fg2": 56.2,
+        "tov": 11.3,
+        "oreb": 27.5,
+        "ftr": 22.5
       },
       "def": {
-        "efg": 51.4,
-        "fg3": 36.7,
-        "fg3r": 39.0,
-        "fg2": 49.1,
-        "tov": 12.8,
-        "ftr": 16.7,
-        "dreb": 75.7
+        "efg": 51.5,
+        "fg3": 36.3,
+        "fg3r": 39.3,
+        "fg2": 49.5,
+        "tov": 12.6,
+        "ftr": 16.9,
+        "dreb": 75.4
       },
       "adj": {
-        "ortg": 119.6,
-        "drtg": 106.9,
-        "net": 12.7
+        "ortg": 120.0,
+        "drtg": 107.8,
+        "net": 12.2
       }
     },
     {
@@ -6517,8 +6529,8 @@
       },
       "adj": {
         "ortg": 113.2,
-        "drtg": 107.3,
-        "net": 5.9
+        "drtg": 107.2,
+        "net": 6.0
       }
     },
     {
@@ -6636,9 +6648,9 @@
         "dreb": 74.1
       },
       "adj": {
-        "ortg": 116.9,
+        "ortg": 116.8,
         "drtg": 111.4,
-        "net": 5.5
+        "net": 5.4
       }
     },
     {
@@ -6733,62 +6745,32 @@
     },
     {
       "team": "Atlanta Hawks",
-      "games": 21,
-      "net": 3.0,
+      "games": 22,
+      "net": 3.3,
       "ortg": 113.3,
-      "drtg": 110.3,
+      "drtg": 110.0,
       "off": {
-        "efg": 52.6,
-        "fg3": 33.7,
-        "fg3r": 45.3,
-        "fg2": 54.3,
-        "tov": 12.8,
+        "efg": 52.7,
+        "fg3": 33.5,
+        "fg3r": 44.9,
+        "fg2": 54.8,
+        "tov": 12.9,
         "oreb": 28.9,
         "ftr": 17.1
       },
       "def": {
-        "efg": 54.0,
-        "fg3": 33.4,
-        "fg3r": 42.3,
-        "fg2": 56.9,
-        "tov": 15.8,
-        "ftr": 21.0,
-        "dreb": 73.1
+        "efg": 53.6,
+        "fg3": 33.3,
+        "fg3r": 42.1,
+        "fg2": 56.3,
+        "tov": 15.5,
+        "ftr": 21.2,
+        "dreb": 73.6
       },
       "adj": {
-        "ortg": 114.7,
-        "drtg": 112.1,
-        "net": 2.6
-      }
-    },
-    {
-      "team": "Philadelphia 76ers",
-      "games": 23,
-      "net": 2.1,
-      "ortg": 115.1,
-      "drtg": 113.0,
-      "off": {
-        "efg": 53.1,
-        "fg3": 34.6,
-        "fg3r": 38.8,
-        "fg2": 53.9,
-        "tov": 10.8,
-        "oreb": 23.3,
-        "ftr": 22.7
-      },
-      "def": {
-        "efg": 53.7,
-        "fg3": 34.6,
-        "fg3r": 41.4,
-        "fg2": 55.0,
-        "tov": 12.6,
-        "ftr": 19.7,
-        "dreb": 74.6
-      },
-      "adj": {
-        "ortg": 115.6,
-        "drtg": 113.6,
-        "net": 2.0
+        "ortg": 114.8,
+        "drtg": 111.8,
+        "net": 3.0
       }
     },
     {
@@ -6819,6 +6801,36 @@
         "ortg": 114.5,
         "drtg": 112.0,
         "net": 2.5
+      }
+    },
+    {
+      "team": "Philadelphia 76ers",
+      "games": 24,
+      "net": 1.7,
+      "ortg": 114.7,
+      "drtg": 113.0,
+      "off": {
+        "efg": 52.8,
+        "fg3": 34.4,
+        "fg3r": 38.8,
+        "fg2": 53.5,
+        "tov": 10.8,
+        "oreb": 22.9,
+        "ftr": 22.8
+      },
+      "def": {
+        "efg": 53.9,
+        "fg3": 34.4,
+        "fg3r": 41.2,
+        "fg2": 55.5,
+        "tov": 12.6,
+        "ftr": 19.6,
+        "dreb": 74.4
+      },
+      "adj": {
+        "ortg": 115.3,
+        "drtg": 113.8,
+        "net": 1.5
       }
     },
     {
@@ -6907,38 +6919,38 @@
       },
       "adj": {
         "ortg": 116.4,
-        "drtg": 116.1,
-        "net": 0.3
+        "drtg": 116.0,
+        "net": 0.4
       }
     },
     {
       "team": "Dallas Mavericks",
-      "games": 21,
-      "net": -0.5,
-      "ortg": 112.8,
-      "drtg": 113.3,
+      "games": 22,
+      "net": -0.8,
+      "ortg": 113.3,
+      "drtg": 114.1,
       "off": {
         "efg": 53.1,
-        "fg3": 33.5,
-        "fg3r": 41.9,
-        "fg2": 55.1,
-        "tov": 13.7,
-        "oreb": 28.0,
+        "fg3": 33.4,
+        "fg3r": 42.1,
+        "fg2": 55.3,
+        "tov": 13.5,
+        "oreb": 28.2,
         "ftr": 20.5
       },
       "def": {
-        "efg": 54.1,
+        "efg": 54.3,
         "fg3": 34.7,
-        "fg3r": 44.2,
-        "fg2": 55.6,
-        "tov": 14.5,
-        "ftr": 19.3,
-        "dreb": 70.4
+        "fg3r": 44.0,
+        "fg2": 56.1,
+        "tov": 14.1,
+        "ftr": 19.6,
+        "dreb": 70.9
       },
       "adj": {
-        "ortg": 114.1,
-        "drtg": 113.8,
-        "net": 0.3
+        "ortg": 114.7,
+        "drtg": 114.6,
+        "net": 0.1
       }
     },
     {
@@ -6996,8 +7008,8 @@
         "dreb": 71.6
       },
       "adj": {
-        "ortg": 116.0,
-        "drtg": 116.0,
+        "ortg": 115.9,
+        "drtg": 115.9,
         "net": 0.0
       }
     },
@@ -7087,8 +7099,8 @@
       },
       "adj": {
         "ortg": 113.9,
-        "drtg": 113.2,
-        "net": 0.7
+        "drtg": 113.1,
+        "net": 0.8
       }
     },
     {
@@ -7207,8 +7219,8 @@
       },
       "adj": {
         "ortg": 108.6,
-        "drtg": 116.0,
-        "net": -7.4
+        "drtg": 115.9,
+        "net": -7.3
       }
     },
     {
@@ -7297,8 +7309,8 @@
       },
       "adj": {
         "ortg": 111.4,
-        "drtg": 111.9,
-        "net": -0.5
+        "drtg": 111.8,
+        "net": -0.4
       }
     },
     {
@@ -7364,9 +7376,9 @@
   ],
   "fourFactorsLeague": {
     "efg": 53.6,
-    "fg3": 35.3,
+    "fg3": 35.2,
     "fg3r": 43.1,
-    "fg2": 54.1,
+    "fg2": 54.2,
     "tov": 13.3,
     "oreb": 27.3,
     "ftr": 21.2
