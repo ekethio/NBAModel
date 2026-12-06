@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05 21:22 ET",
- "today": "2026-12-05",
+ "updatedAt": "2026-12-06 17:24 ET",
+ "today": "2026-12-06",
  "models": {
   "A": {
    "record": {
@@ -16,6 +16,16 @@
     "units": 1.45
    },
    "history": [
+    {
+     "id": "401937099",
+     "date": "2026-12-06",
+     "tip": "2026-12-06T23:00Z",
+     "matchup": "WSH @ NY",
+     "side": "Over",
+     "line": 216.5,
+     "posted": "2026-12-06 17:24 ET",
+     "passed": true
+    },
     {
      "id": "401910084",
      "date": "2026-12-02",
@@ -276,26 +286,6 @@
      "won": false
     },
     {
-     "team": "MEM",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.3,
-     "prev": 0.35,
-     "last_date": "2026-12-02",
-     "last_opp": "DET",
-     "won": false
-    },
-    {
-     "team": "DET",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.27,
-     "prev": 0.51,
-     "last_date": "2026-12-02",
-     "last_opp": "MEM",
-     "won": true
-    },
-    {
      "team": "MIL",
      "status": "one game",
      "side": "Under",
@@ -336,16 +326,6 @@
      "won": true
     },
     {
-     "team": "POR",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.95,
-     "prev": -0.12,
-     "last_date": "2026-12-03",
-     "last_opp": "UTAH",
-     "won": true
-    },
-    {
      "team": "CHI",
      "status": "one game",
      "side": "Over",
@@ -371,6 +351,16 @@
     "units": 5.73
    },
    "history": [
+    {
+     "id": "401937099",
+     "date": "2026-12-06",
+     "tip": "2026-12-06T23:00Z",
+     "matchup": "WSH @ NY",
+     "side": "Over",
+     "line": 216.5,
+     "posted": "2026-12-06 17:24 ET",
+     "passed": true
+    },
     {
      "id": "401909451",
      "date": "2026-12-04",
@@ -821,26 +811,6 @@
      "won": false
     },
     {
-     "team": "MEM",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.36,
-     "prev": 0.41,
-     "last_date": "2026-12-02",
-     "last_opp": "DET",
-     "won": false
-    },
-    {
-     "team": "DET",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.1,
-     "prev": 0.34,
-     "last_date": "2026-12-02",
-     "last_opp": "MEM",
-     "won": true
-    },
-    {
      "team": "MIL",
      "status": "one game",
      "side": "Under",
@@ -967,7 +937,7 @@
    "fastest": [
     {
      "team": "ATL",
-     "gap": -1.11
+     "gap": -1.12
     },
     {
      "team": "MIA",
@@ -978,12 +948,12 @@
      "gap": -0.48
     },
     {
-     "team": "MEM",
-     "gap": -0.36
-    },
-    {
      "team": "IND",
      "gap": -0.34
+    },
+    {
+     "team": "MEM",
+     "gap": -0.33
     }
    ]
   }
