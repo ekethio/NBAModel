@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06 21:34 ET",
- "today": "2026-12-06",
+ "updatedAt": "2026-12-07 23:29 ET",
+ "today": "2026-12-07",
  "models": {
   "A": {
    "record": {
@@ -248,24 +248,14 @@
    ],
    "watch": [
     {
-     "team": "BKN",
-     "status": "triggered",
-     "side": "Under",
-     "last": 0.95,
-     "prev": 1.58,
-     "last_date": "2026-12-02",
-     "last_opp": "OKC",
-     "won": true
-    },
-    {
-     "team": "GS",
+     "team": "TOR",
      "status": "one game",
      "side": "Over",
-     "last": -1.66,
-     "prev": -0.54,
-     "last_date": "2026-12-01",
-     "last_opp": "UTAH",
-     "won": false
+     "last": -1.25,
+     "prev": 0.09,
+     "last_date": "2026-12-07",
+     "last_opp": "CHA",
+     "won": true
     },
     {
      "team": "UTAH",
@@ -278,34 +268,34 @@
      "won": true
     },
     {
-     "team": "DEN",
+     "team": "NO",
      "status": "one game",
      "side": "Over",
-     "last": -1.04,
-     "prev": -0.04,
-     "last_date": "2026-12-02",
-     "last_opp": "PHI",
+     "last": -1.06,
+     "prev": -0.55,
+     "last_date": "2026-12-07",
+     "last_opp": "GS",
      "won": false
     },
     {
-     "team": "IND",
+     "team": "DEN",
      "status": "one game",
      "side": "Under",
-     "last": 0.99,
-     "prev": 0.46,
-     "last_date": "2026-12-02",
-     "last_opp": "ATL",
+     "last": 1.0,
+     "prev": -1.06,
+     "last_date": "2026-12-06",
+     "last_opp": "SAC",
      "won": true
     },
     {
-     "team": "CHI",
+     "team": "MIN",
      "status": "one game",
-     "side": "Over",
-     "last": -0.92,
-     "prev": -0.05,
-     "last_date": "2026-12-03",
-     "last_opp": "CLE",
-     "won": false
+     "side": "Under",
+     "last": 0.92,
+     "prev": -0.13,
+     "last_date": "2026-12-06",
+     "last_opp": "LAC",
+     "won": true
     }
    ]
   },
@@ -735,14 +725,14 @@
    ],
    "watch": [
     {
-     "team": "IND",
+     "team": "NO",
      "status": "triggered",
-     "side": "Under",
-     "last": 1.4,
-     "prev": 0.87,
-     "last_date": "2026-12-02",
-     "last_opp": "ATL",
-     "won": true
+     "side": "Over",
+     "last": -1.44,
+     "prev": -0.94,
+     "last_date": "2026-12-07",
+     "last_opp": "GS",
+     "won": false
     },
     {
      "team": "PHX",
@@ -755,24 +745,24 @@
      "won": false
     },
     {
-     "team": "BKN",
-     "status": "triggered",
-     "side": "Under",
-     "last": 0.81,
-     "prev": 1.44,
-     "last_date": "2026-12-02",
-     "last_opp": "OKC",
+     "team": "TOR",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.34,
+     "prev": -0.01,
+     "last_date": "2026-12-07",
+     "last_opp": "CHA",
      "won": true
     },
     {
-     "team": "GS",
+     "team": "DEN",
      "status": "one game",
-     "side": "Over",
-     "last": -1.76,
-     "prev": -0.64,
-     "last_date": "2026-12-01",
-     "last_opp": "UTAH",
-     "won": false
+     "side": "Under",
+     "last": 1.11,
+     "prev": -0.95,
+     "last_date": "2026-12-06",
+     "last_opp": "SAC",
+     "won": true
     },
     {
      "team": "UTAH",
@@ -795,33 +785,13 @@
      "won": false
     },
     {
-     "team": "CHI",
+     "team": "LAC",
      "status": "one game",
      "side": "Over",
-     "last": -0.91,
-     "prev": -0.04,
-     "last_date": "2026-12-03",
-     "last_opp": "CLE",
-     "won": false
-    },
-    {
-     "team": "DEN",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.9,
-     "prev": 0.1,
-     "last_date": "2026-12-02",
-     "last_opp": "PHI",
-     "won": false
-    },
-    {
-     "team": "NO",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.89,
-     "prev": 0.22,
-     "last_date": "2026-12-02",
-     "last_opp": "LAL",
+     "last": -0.8,
+     "prev": -0.01,
+     "last_date": "2026-12-06",
+     "last_opp": "MIN",
      "won": false
     }
    ]
@@ -889,15 +859,15 @@
     },
     {
      "team": "CHI",
-     "gap": -0.49
-    },
-    {
-     "team": "IND",
-     "gap": -0.34
+     "gap": -0.47
     },
     {
      "team": "MEM",
      "gap": -0.33
+    },
+    {
+     "team": "IND",
+     "gap": -0.32
     }
    ]
   }
