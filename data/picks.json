@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08 20:20 ET",
- "today": "2026-12-08",
+ "updatedAt": "2026-12-09 00:50 ET",
+ "today": "2026-12-09",
  "models": {
   "A": {
    "record": {
@@ -258,6 +258,16 @@
      "won": true
     },
     {
+     "team": "SA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.1,
+     "prev": 0.24,
+     "last_date": "2026-12-08",
+     "last_opp": "MEM",
+     "won": true
+    },
+    {
      "team": "UTAH",
      "status": "one game",
      "side": "Over",
@@ -296,6 +306,16 @@
      "last_date": "2026-12-06",
      "last_opp": "LAC",
      "won": true
+    },
+    {
+     "team": "MEM",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.88,
+     "prev": 0.02,
+     "last_date": "2026-12-08",
+     "last_opp": "SA",
+     "won": false
     }
    ]
   },
@@ -765,6 +785,16 @@
      "won": true
     },
     {
+     "team": "SA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.09,
+     "prev": 0.23,
+     "last_date": "2026-12-08",
+     "last_opp": "MEM",
+     "won": true
+    },
+    {
      "team": "UTAH",
      "status": "one game",
      "side": "Over",
@@ -773,6 +803,16 @@
      "last_date": "2026-12-06",
      "last_opp": "MIL",
      "won": true
+    },
+    {
+     "team": "MEM",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.0,
+     "prev": -0.1,
+     "last_date": "2026-12-08",
+     "last_opp": "SA",
+     "won": false
     },
     {
      "team": "MIL",
@@ -851,7 +891,7 @@
    "fastest": [
     {
      "team": "ATL",
-     "gap": -1.12
+     "gap": -1.09
     },
     {
      "team": "MIA",
@@ -863,7 +903,7 @@
     },
     {
      "team": "MEM",
-     "gap": -0.33
+     "gap": -0.36
     },
     {
      "team": "IND",
