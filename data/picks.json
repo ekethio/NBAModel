@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09 00:50 ET",
- "today": "2026-12-09",
+ "updatedAt": "2026-12-10 04:42 ET",
+ "today": "2026-12-10",
  "models": {
   "A": {
    "record": {
@@ -333,6 +333,26 @@
     "units": 6.64
    },
    "history": [
+    {
+     "id": "401937113",
+     "date": "2026-12-10",
+     "tip": "2026-12-11T02:00Z",
+     "matchup": "OKC @ PHX",
+     "side": "Under",
+     "line": 220.5,
+     "posted": "2026-12-10 00:49 ET",
+     "passed": true
+    },
+    {
+     "id": "401937110",
+     "date": "2026-12-10",
+     "tip": "2026-12-11T00:30Z",
+     "matchup": "NO @ BKN",
+     "side": "Over",
+     "line": 231.5,
+     "posted": "2026-12-10 00:49 ET",
+     "passed": true
+    },
     {
      "id": "401937099",
      "date": "2026-12-06",
