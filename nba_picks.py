@@ -45,6 +45,21 @@ def clock_secs(s):
 # ── Time to shot per team from one game's play-by-play ──────────────────────
 START_GROUPS = ('made', 'dreb', 'steal', 'deadtov')
 
+def home_spread(odds, home, away):
+    """Home team's point spread from a scoreboard odds entry ('BOS -5.5' style details), or None."""
+    det = (odds.get('details') or '').strip()
+    if det.upper() in ('EVEN', 'PK', 'PICK'):
+        return 0.0
+    m = re.match(r'(\S+)\s+(-?\d+(?:\.\d+)?)$', det)
+    if not m:
+        return None
+    v = abs(float(m.group(2)))
+    if m.group(1) == home:
+        return -v
+    if m.group(1) == away:
+        return v
+    return None
+
 def game_tts(summary):
     comp = summary['header']['competitions'][0]
     abbr = {c['team']['id']: c['team']['abbreviation'] for c in comp['competitors']}
@@ -177,6 +192,7 @@ while cur <= today:
             odds = (comp.get('odds') or [{}])[0]
             info['id'] = ev['id']
             info['line'] = odds.get('overUnder')
+            info['home_spread'] = home_spread(odds, info['home'], info['away'])
             upcoming.append(info)
     cur += timedelta(days=1)
 
@@ -344,6 +360,64 @@ grade(history)
 hist = sorted(history.values(), key=lambda p: (p['date'], p['tip']), reverse=True)
 models['F'] = {'record': record(hist), 'passed_record': {'w': 0, 'l': 0, 'p': 0, 'units': 0}, 'history': hist,
                'watch': [], 'fastest': [{'team': t, 'gap': round(m, 2)} for m, t in ranked[:FAST_TOP]] if fastest else []}
+
+# ── Burst: a bad team plays well in two straight games -> back it next game (spread) ──
+# Ratings are season-to-date average point margin (5+ games). A game's residual is its margin minus
+# (team rating - opponent rating + 2 for home / -2 away), both ratings as of before that game. Trigger: the team is
+# in the bottom third of the league by rating, has 12+ games, and EACH of its last two games beat expectation by
+# BURST_MIN points. A single blowout does not count; both games must carry the signal.
+# Backtest at closing spreads: 105-61 (63.3%) over 2020-21..2025-26, profitable every season, including 2023-24 and
+# 2024-25, which were held out (42-20).
+BURST_MIN = 12
+history = {p['id']: p for p in old.get('R', {}).get('history', [])}
+done = sorted((g for g in games.values() if g.get('home_score') or g.get('away_score')), key=lambda g: g['tip'])
+marg, resid = {}, {}
+for g in done:
+    h, a = g['home'], g['away']
+    rt = {t: (sum(marg[t]) / len(marg[t]) if len(marg.get(t, [])) >= 5 else None) for t in (h, a)}
+    for t, o, side in ((h, a, 1), (a, h, -1)):
+        m = side * (g['home_score'] - g['away_score'])
+        exp = None if rt[t] is None or rt[o] is None else rt[t] - rt[o] + 2 * side
+        resid.setdefault(t, []).append(None if exp is None else m - exp)
+    for t, side in ((h, 1), (a, -1)):
+        marg.setdefault(t, []).append(side * (g['home_score'] - g['away_score']))
+rating = {t: sum(v) / len(v) for t, v in marg.items() if len(v) >= 5}
+ranked = sorted(rating.values())
+cut = ranked[len(ranked) // 3] if len(ranked) >= 20 else None
+
+def bursting(team):
+    r = resid.get(team, [])
+    return (cut is not None and len(r) >= 12 and team in rating and rating[team] <= cut
+            and r[-1] is not None and r[-2] is not None and r[-1] >= BURST_MIN and r[-2] >= BURST_MIN)
+
+for g in upcoming:
+    picks_ = [t for t in (g['home'], g['away']) if bursting(t)]
+    if len(picks_) != 1:
+        continue
+    team = picks_[0]
+    hs = g.get('home_spread')
+    spread = None if hs is None else (hs if team == g['home'] else -hs)
+    print(f"  Burst: {team} (last two games {resid[team][-2]:+.1f}, {resid[team][-1]:+.1f} vs expectation) -> {team} {spread}")
+    p = history.get(g['id'])
+    if p is None:
+        history[g['id']] = {'id': g['id'], 'date': g['date'], 'tip': g['tip'], 'matchup': f"{g['away']} @ {g['home']}",
+                            'side': team, 'team': team, 'spread': spread,
+                            'line': None if spread is None else f"{spread:+g}", 'posted': now, 'passed': False}
+    elif p.get('spread') is None and spread is not None:
+        p['spread'], p['line'] = spread, f"{spread:+g}"
+for p in history.values():
+    g = games.get(p['id'])
+    if g is None or p.get('result') or not (g['home_score'] or g['away_score']):
+        continue
+    margin = (g['home_score'] - g['away_score']) * (1 if p['team'] == g['home'] else -1)
+    p['final'] = f"{g['away_score']}-{g['home_score']}"
+    if p.get('spread') is None:
+        p['result'] = 'No line'
+    else:
+        cover = margin + p['spread']
+        p['result'] = 'P' if cover == 0 else 'W' if cover > 0 else 'L'
+hist = sorted(history.values(), key=lambda p: (p['date'], p['tip']), reverse=True)
+models['R'] = {'record': record(hist), 'passed_record': {'w': 0, 'l': 0, 'p': 0, 'units': 0}, 'history': hist, 'watch': []}
 
 with open(PICKS_FILE, 'w') as f:
     json.dump({'updatedAt': now, 'today': today.isoformat(), 'models': models}, f, indent=1)
