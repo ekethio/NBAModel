@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10 05:10 ET",
- "today": "2026-12-10",
+ "updatedAt": "2026-12-11 02:41 ET",
+ "today": "2026-12-11",
  "models": {
   "A": {
    "record": {
@@ -248,13 +248,83 @@
    ],
    "watch": [
     {
-     "team": "TOR",
+     "team": "UTAH",
+     "status": "triggered",
+     "side": "Over",
+     "last": -1.35,
+     "prev": -1.19,
+     "last_date": "2026-12-10",
+     "last_opp": "LAL",
+     "won": true
+    },
+    {
+     "team": "NO",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.75,
+     "prev": -1.05,
+     "last_date": "2026-12-10",
+     "last_opp": "BKN",
+     "won": false
+    },
+    {
+     "team": "IND",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.68,
+     "prev": 0.51,
+     "last_date": "2026-12-10",
+     "last_opp": "WSH",
+     "won": false
+    },
+    {
+     "team": "DEN",
      "status": "one game",
      "side": "Over",
-     "last": -1.25,
-     "prev": 0.09,
-     "last_date": "2026-12-07",
+     "last": -1.4,
+     "prev": 1.19,
+     "last_date": "2026-12-10",
+     "last_opp": "GS",
+     "won": false
+    },
+    {
+     "team": "NY",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.38,
+     "prev": 0.57,
+     "last_date": "2026-12-10",
      "last_opp": "CHA",
+     "won": true
+    },
+    {
+     "team": "ORL",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.33,
+     "prev": -0.09,
+     "last_date": "2026-12-10",
+     "last_opp": "CHI",
+     "won": false
+    },
+    {
+     "team": "CHA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.16,
+     "prev": 0.64,
+     "last_date": "2026-12-10",
+     "last_opp": "NY",
+     "won": false
+    },
+    {
+     "team": "WSH",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.13,
+     "prev": 0.63,
+     "last_date": "2026-12-10",
+     "last_opp": "IND",
      "won": true
     },
     {
@@ -268,43 +338,33 @@
      "won": true
     },
     {
-     "team": "UTAH",
+     "team": "HOU",
      "status": "one game",
      "side": "Over",
      "last": -1.1,
-     "prev": -0.26,
-     "last_date": "2026-12-06",
-     "last_opp": "MIL",
+     "prev": -0.08,
+     "last_date": "2026-12-10",
+     "last_opp": "LAC",
      "won": true
     },
     {
-     "team": "NO",
+     "team": "CLE",
      "status": "one game",
-     "side": "Over",
-     "last": -1.06,
-     "prev": -0.55,
-     "last_date": "2026-12-07",
-     "last_opp": "GS",
+     "side": "Under",
+     "last": 1.07,
+     "prev": 0.31,
+     "last_date": "2026-12-10",
+     "last_opp": "MIA",
      "won": false
     },
     {
-     "team": "DEN",
+     "team": "MIA",
      "status": "one game",
-     "side": "Under",
-     "last": 1.0,
-     "prev": -1.06,
-     "last_date": "2026-12-06",
-     "last_opp": "SAC",
-     "won": true
-    },
-    {
-     "team": "MIN",
-     "status": "one game",
-     "side": "Under",
-     "last": 0.92,
-     "prev": -0.13,
-     "last_date": "2026-12-06",
-     "last_opp": "LAC",
+     "side": "Over",
+     "last": -0.9,
+     "prev": -0.16,
+     "last_date": "2026-12-10",
+     "last_opp": "CLE",
      "won": true
     },
     {
@@ -327,10 +387,10 @@
     "units": 1.36
    },
    "passed_record": {
-    "w": 15,
-    "l": 7,
+    "w": 16,
+    "l": 8,
     "p": 0,
-    "units": 6.64
+    "units": 6.55
    },
    "history": [
     {
@@ -341,7 +401,9 @@
      "side": "Under",
      "line": 220.5,
      "posted": "2026-12-10 00:49 ET",
-     "passed": true
+     "passed": true,
+     "final": 227,
+     "result": "L"
     },
     {
      "id": "401937110",
@@ -351,7 +413,9 @@
      "side": "Over",
      "line": 231.5,
      "posted": "2026-12-10 00:49 ET",
-     "passed": true
+     "passed": true,
+     "final": 237,
+     "result": "W"
     },
     {
      "id": "401937099",
@@ -765,43 +829,83 @@
    ],
    "watch": [
     {
-     "team": "NO",
-     "status": "triggered",
-     "side": "Over",
-     "last": -1.44,
-     "prev": -0.94,
-     "last_date": "2026-12-07",
-     "last_opp": "GS",
-     "won": false
-    },
-    {
-     "team": "PHX",
+     "team": "NY",
      "status": "triggered",
      "side": "Under",
-     "last": 0.83,
-     "prev": 0.9,
-     "last_date": "2026-12-06",
-     "last_opp": "HOU",
-     "won": false
-    },
-    {
-     "team": "TOR",
-     "status": "one game",
-     "side": "Over",
-     "last": -1.34,
-     "prev": -0.01,
-     "last_date": "2026-12-07",
+     "last": 1.8,
+     "prev": 0.99,
+     "last_date": "2026-12-10",
      "last_opp": "CHA",
      "won": true
     },
     {
-     "team": "DEN",
+     "team": "UTAH",
+     "status": "triggered",
+     "side": "Over",
+     "last": -1.05,
+     "prev": -0.9,
+     "last_date": "2026-12-10",
+     "last_opp": "LAL",
+     "won": true
+    },
+    {
+     "team": "IND",
      "status": "one game",
      "side": "Under",
-     "last": 1.11,
-     "prev": -0.95,
-     "last_date": "2026-12-06",
-     "last_opp": "SAC",
+     "last": 1.61,
+     "prev": 0.44,
+     "last_date": "2026-12-10",
+     "last_opp": "WSH",
+     "won": false
+    },
+    {
+     "team": "NO",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.47,
+     "prev": -1.33,
+     "last_date": "2026-12-10",
+     "last_opp": "BKN",
+     "won": false
+    },
+    {
+     "team": "CLE",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.41,
+     "prev": 0.65,
+     "last_date": "2026-12-10",
+     "last_opp": "MIA",
+     "won": false
+    },
+    {
+     "team": "DEN",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.33,
+     "prev": 1.26,
+     "last_date": "2026-12-10",
+     "last_opp": "GS",
+     "won": false
+    },
+    {
+     "team": "ORL",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.27,
+     "prev": -0.14,
+     "last_date": "2026-12-10",
+     "last_opp": "CHI",
+     "won": false
+    },
+    {
+     "team": "MIA",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.2,
+     "prev": -0.46,
+     "last_date": "2026-12-10",
+     "last_opp": "CLE",
      "won": true
     },
     {
@@ -815,14 +919,14 @@
      "won": true
     },
     {
-     "team": "UTAH",
+     "team": "CHA",
      "status": "one game",
-     "side": "Over",
-     "last": -1.02,
-     "prev": -0.18,
-     "last_date": "2026-12-06",
-     "last_opp": "MIL",
-     "won": true
+     "side": "Under",
+     "last": 1.03,
+     "prev": 0.51,
+     "last_date": "2026-12-10",
+     "last_opp": "NY",
+     "won": false
     },
     {
      "team": "MEM",
@@ -835,24 +939,24 @@
      "won": false
     },
     {
-     "team": "MIL",
+     "team": "WSH",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.99,
+     "prev": 0.77,
+     "last_date": "2026-12-10",
+     "last_opp": "IND",
+     "won": true
+    },
+    {
+     "team": "HOU",
      "status": "one game",
      "side": "Over",
      "last": -0.93,
-     "prev": 0.9,
-     "last_date": "2026-12-06",
-     "last_opp": "UTAH",
-     "won": false
-    },
-    {
-     "team": "LAC",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.8,
-     "prev": -0.01,
-     "last_date": "2026-12-06",
-     "last_opp": "MIN",
-     "won": false
+     "prev": 0.09,
+     "last_date": "2026-12-10",
+     "last_opp": "LAC",
+     "won": true
     }
    ]
   },
@@ -911,23 +1015,23 @@
    "fastest": [
     {
      "team": "ATL",
-     "gap": -1.09
+     "gap": -1.1
     },
     {
      "team": "MIA",
-     "gap": -0.84
+     "gap": -0.85
     },
     {
      "team": "CHI",
-     "gap": -0.47
+     "gap": -0.48
     },
     {
      "team": "MEM",
-     "gap": -0.36
+     "gap": -0.37
     },
     {
-     "team": "IND",
-     "gap": -0.32
+     "team": "POR",
+     "gap": -0.27
     }
    ]
   }
