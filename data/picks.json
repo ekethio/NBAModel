@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11 05:55 ET",
- "today": "2026-12-11",
+ "updatedAt": "2026-12-12 01:12 ET",
+ "today": "2026-12-12",
  "models": {
   "A": {
    "record": {
@@ -16,6 +16,16 @@
     "units": 2.36
    },
    "history": [
+    {
+     "id": "401910096",
+     "date": "2026-12-12",
+     "tip": "2026-12-13T02:30Z",
+     "matchup": "DEN @ UTAH",
+     "side": "Over",
+     "line": 235.5,
+     "posted": "2026-12-12 01:12 ET",
+     "passed": false
+    },
     {
      "id": "401937099",
      "date": "2026-12-06",
@@ -328,16 +338,6 @@
      "won": true
     },
     {
-     "team": "SA",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.1,
-     "prev": 0.24,
-     "last_date": "2026-12-08",
-     "last_opp": "MEM",
-     "won": true
-    },
-    {
      "team": "HOU",
      "status": "one game",
      "side": "Over",
@@ -393,6 +393,26 @@
     "units": 6.55
    },
    "history": [
+    {
+     "id": "401910096",
+     "date": "2026-12-12",
+     "tip": "2026-12-13T02:30Z",
+     "matchup": "DEN @ UTAH",
+     "side": "Over",
+     "line": 235.5,
+     "posted": "2026-12-12 01:12 ET",
+     "passed": false
+    },
+    {
+     "id": "401910094",
+     "date": "2026-12-12",
+     "tip": "2026-12-13T01:30Z",
+     "matchup": "NY @ MIA",
+     "side": "Under",
+     "line": 223.5,
+     "posted": "2026-12-12 01:12 ET",
+     "passed": false
+    },
     {
      "id": "401937113",
      "date": "2026-12-10",
@@ -909,16 +929,6 @@
      "won": true
     },
     {
-     "team": "SA",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.09,
-     "prev": 0.23,
-     "last_date": "2026-12-08",
-     "last_opp": "MEM",
-     "won": true
-    },
-    {
      "team": "CHA",
      "status": "one game",
      "side": "Under",
@@ -974,6 +984,16 @@
     "units": 0
    },
    "history": [
+    {
+     "id": "401910097",
+     "date": "2026-12-12",
+     "tip": "2026-12-13T03:00Z",
+     "matchup": "ATL @ POR",
+     "side": "Over",
+     "line": 227.5,
+     "posted": "2026-12-12 01:12 ET",
+     "passed": false
+    },
     {
      "id": "401910085",
      "date": "2026-12-02",
