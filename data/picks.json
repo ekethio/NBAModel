@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-15 10:45 ET",
- "today": "2026-12-15",
+ "updatedAt": "2026-12-16 02:24 ET",
+ "today": "2026-12-16",
  "models": {
   "A": {
    "record": {
     "w": 4,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "units": -1.36
+    "units": -2.36
    },
    "passed_record": {
     "w": 8,
@@ -17,6 +17,26 @@
    },
    "history": [
     {
+     "id": "401910117",
+     "date": "2026-12-16",
+     "tip": "2026-12-17T00:00Z",
+     "matchup": "WSH @ BOS",
+     "side": "Over",
+     "line": 218.5,
+     "posted": "2026-12-16 02:24 ET",
+     "passed": false
+    },
+    {
+     "id": "401910120",
+     "date": "2026-12-16",
+     "tip": "2026-12-17T00:00Z",
+     "matchup": "GS @ IND",
+     "side": "Under",
+     "line": 232.5,
+     "posted": "2026-12-16 02:24 ET",
+     "passed": false
+    },
+    {
      "id": "401910116",
      "date": "2026-12-15",
      "tip": "2026-12-16T04:00Z",
@@ -24,7 +44,9 @@
      "side": "Over",
      "line": 231.5,
      "posted": "2026-12-15 07:06 ET",
-     "passed": false
+     "passed": false,
+     "final": 231,
+     "result": "L"
     },
     {
      "id": "401910113",
@@ -302,16 +324,6 @@
      "won": true
     },
     {
-     "team": "DEN",
-     "status": "triggered",
-     "side": "Over",
-     "last": -1.35,
-     "prev": -1.41,
-     "last_date": "2026-12-12",
-     "last_opp": "UTAH",
-     "won": true
-    },
-    {
      "team": "LAL",
      "status": "one game",
      "side": "Over",
@@ -352,6 +364,16 @@
      "won": false
     },
     {
+     "team": "SA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.1,
+     "prev": -0.4,
+     "last_date": "2026-12-15",
+     "last_opp": "CLE",
+     "won": true
+    },
+    {
      "team": "CHA",
      "status": "one game",
      "side": "Under",
@@ -362,16 +384,6 @@
      "won": true
     },
     {
-     "team": "CLE",
-     "status": "one game",
-     "side": "Over",
-     "last": -1.05,
-     "prev": 1.08,
-     "last_date": "2026-12-12",
-     "last_opp": "GS",
-     "won": false
-    },
-    {
      "team": "HOU",
      "status": "one game",
      "side": "Over",
@@ -380,6 +392,16 @@
      "last_date": "2026-12-14",
      "last_opp": "NY",
      "won": false
+    },
+    {
+     "team": "DEN",
+     "status": "one game",
+     "side": "Under",
+     "last": 0.89,
+     "prev": -1.26,
+     "last_date": "2026-12-15",
+     "last_opp": "POR",
+     "won": true
     },
     {
      "team": "MIL",
@@ -406,9 +428,9 @@
   "B": {
    "record": {
     "w": 9,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "units": 3.18
+    "units": 2.18
    },
    "passed_record": {
     "w": 17,
@@ -418,6 +440,16 @@
    },
    "history": [
     {
+     "id": "401910120",
+     "date": "2026-12-16",
+     "tip": "2026-12-17T00:00Z",
+     "matchup": "GS @ IND",
+     "side": "Under",
+     "line": 232.5,
+     "posted": "2026-12-16 02:24 ET",
+     "passed": false
+    },
+    {
      "id": "401910116",
      "date": "2026-12-15",
      "tip": "2026-12-16T04:00Z",
@@ -425,7 +457,9 @@
      "side": "Over",
      "line": 231.5,
      "posted": "2026-12-15 07:06 ET",
-     "passed": false
+     "passed": false,
+     "final": 231,
+     "result": "L"
     },
     {
      "id": "401910113",
@@ -921,16 +955,6 @@
      "won": true
     },
     {
-     "team": "DEN",
-     "status": "triggered",
-     "side": "Over",
-     "last": -1.5,
-     "prev": -1.56,
-     "last_date": "2026-12-12",
-     "last_opp": "UTAH",
-     "won": true
-    },
-    {
      "team": "IND",
      "status": "triggered",
      "side": "Under",
@@ -981,6 +1005,16 @@
      "won": true
     },
     {
+     "team": "SA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.06,
+     "prev": -0.45,
+     "last_date": "2026-12-15",
+     "last_opp": "CLE",
+     "won": true
+    },
+    {
      "team": "LAC",
      "status": "one game",
      "side": "Under",
@@ -1011,14 +1045,14 @@
      "won": true
     },
     {
-     "team": "CLE",
+     "team": "DEN",
      "status": "one game",
-     "side": "Over",
-     "last": -0.8,
-     "prev": 1.33,
-     "last_date": "2026-12-12",
-     "last_opp": "GS",
-     "won": false
+     "side": "Under",
+     "last": 0.85,
+     "prev": -1.3,
+     "last_date": "2026-12-15",
+     "last_opp": "POR",
+     "won": true
     }
    ]
   },
@@ -1036,6 +1070,16 @@
     "units": 0
    },
    "history": [
+    {
+     "id": "401910125",
+     "date": "2026-12-16",
+     "tip": "2026-12-17T01:00Z",
+     "matchup": "MIA @ MEM",
+     "side": "Over",
+     "line": 229.5,
+     "posted": "2026-12-16 02:24 ET",
+     "passed": false
+    },
     {
      "id": "401910108",
      "date": "2026-12-14",
@@ -1117,7 +1161,7 @@
     },
     {
      "team": "POR",
-     "gap": -0.27
+     "gap": -0.25
     }
    ]
   }
