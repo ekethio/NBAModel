@@ -10,7 +10,11 @@ days). Ratings are full-strength (players who sat are priced separately) and shi
 stays close to each team's actual possessions.
 
 Missing players: anyone who played in 3+ of his team's previous 8 games, averages 12+ minutes, and did not play.
-Player value = minutes per game x Game Score per minute above replacement (45% of league rate).
+Player value v = minutes per game x Game Score per minute above replacement (45% of league rate). A missing
+player costs a1*v + a2*v^2 points per 100 (stars cost more than in proportion), plus his own adjustment, fitted from
+the games he missed and held close to the curve (prior SD 0.75 per 100), 84% off his team's offense, 16% its
+defense. Tested by refitting each day on earlier games only and predicting the next day's closing spreads
+(Nov 25 - Dec 16, 135 games): one flat rate 1.64 points off, the curve 1.59, curve + own adjustments 1.52.
 """
 import argparse
 import gzip
@@ -28,6 +32,8 @@ import pbp  # noqa: E402
 
 ODDS = 'https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/{0}/competitions/{0}/odds'
 OT_PTS = 1.2
+FO, FD = 0.84, 0.16      # share of a missing player's cost taken off his team's offense / added to its defense
+PLAYER_SD = 0.75         # how far a player's own price may move from the curve (points per 100, prior SD)
 
 
 def num(x):
@@ -114,8 +120,9 @@ def player_values(G):
 
 
 def absences(G, pl, val):
+    """{(tip, team): [player keys missing]} for players with positive value."""
     hist = defaultdict(list)
-    miss, names = {}, {}
+    miss = {}
     for g in G:
         for t in (g['home'], g['away']):
             cnt = defaultdict(int)
@@ -124,15 +131,13 @@ def absences(G, pl, val):
                     if played(p):
                         cnt[p['id']] += 1
             now = {p['id'] for p in g['players'][t] if played(p)}
-            out = [pid for pid, c in cnt.items() if c >= 3 and pid not in now and (t, pid) in val
-                   and pl[(t, pid)]['min'] / pl[(t, pid)]['g'] >= 12]
-            miss[(g['tip'], t)] = sum(max(0.0, val[(t, pid)]) for pid in out)
-            names[(g['tip'], t)] = [pl[(t, pid)]['name'] for pid in out]
+            miss[(g['tip'], t)] = [(t, pid) for pid, c in cnt.items() if c >= 3 and pid not in now and (t, pid) in val
+                                   and pl[(t, pid)]['min'] / pl[(t, pid)]['g'] >= 12 and val[(t, pid)] > 0]
             hist[t].append(g)
-    return miss, names
+    return miss
 
 
-def fit(G, miss, half, today):
+def fit(G, miss, val, half, today):
     T = sorted({g['home'] for g in G} | {g['away'] for g in G})
     TI = {t: i for i, t in enumerate(T)}
     N = len(T)
@@ -146,29 +151,39 @@ def fit(G, miss, half, today):
     w = 0.5 ** (age / half)
     sc = np.array([g['sc'] for g in G], float)
     tc = np.array([g['tc'] for g in G], float)
-    mh = np.array([miss[(g['tip'], g['home'])] for g in G])
-    ma = np.array([miss[(g['tip'], g['away'])] for g in G])
     hi = np.array([TI[g['home']] for g in G])
     ai = np.array([TI[g['away']] for g in G])
+    P = sorted({k for g in G for t in (g['home'], g['away']) for k in miss[(g['tip'], t)]})
+    PI = {k: i for i, k in enumerate(P)}
+    NP = len(P)
+    Vh, Va = np.zeros((len(G), 2)), np.zeros((len(G), 2))
+    Dh, Da = np.zeros((len(G), NP)), np.zeros((len(G), NP))
+    for i, g in enumerate(G):
+        for side, V, D in (('home', Vh, Dh), ('away', Va, Da)):
+            for k in miss[(g['tip'], g[side])]:
+                V[i] += (val[k], val[k] ** 2)
+                D[i, PI[k]] = 1
 
     def unpack(x):
-        return x[:N], x[N:2 * N], x[2 * N:3 * N], x[3 * N], x[3 * N + 1], x[3 * N + 2], x[3 * N + 3]
+        return x[:N], x[N:2 * N], x[2 * N:3 * N], x[3 * N], x[3 * N + 1], x[3 * N + 2], x[3 * N + 3], x[3 * N + 4:]
 
     def pred(x):
-        o, d, p, L, hca, ao, ad = unpack(x)
+        o, d, p, L, hca, a1, a2, own = unpack(x)
+        Eh = a1 * Vh[:, 0] + a2 * Vh[:, 1] + Dh @ own
+        Ea = a1 * Va[:, 0] + a2 * Va[:, 1] + Da @ own
         poss = LP + p[hi] + p[ai]
-        eh = L + o[hi] + d[ai] + hca / 2 - ao * mh + ad * ma
-        ea = L + o[ai] + d[hi] - hca / 2 - ao * ma + ad * mh
+        eh = L + o[hi] + d[ai] + hca / 2 - FO * Eh + FD * Ea
+        ea = L + o[ai] + d[hi] - hca / 2 - FO * Ea + FD * Eh
         return -(poss * (eh - ea) / 100), poss * (eh + ea) / 100 + OT_PTS
 
     def resid(x):
         s, t = pred(x)
-        o, d, p, *_ = unpack(x)
+        o, d, p, *_, own = unpack(x)
         return np.concatenate([np.sqrt(w) * (s - sc) / 1.5, np.sqrt(w) * (t - tc) / 2.5, o / 6.0, d / 6.0,
-                               (p - pdata) / 2.5, [o.sum() * 3, d.sum() * 3]])
+                               (p - pdata) / 2.5, [o.sum() * 3, d.sum() * 3], own / PLAYER_SD])
 
-    x = np.concatenate([np.zeros(2 * N), pdata, [114.0, 2.0, 1.0, 1.0]])
-    for _ in range(30):
+    x = np.concatenate([np.zeros(2 * N), pdata, [114.0, 2.0, 1.7, 0.0], np.zeros(NP)])
+    for _ in range(20):
         r0 = resid(x)
         J = np.empty((len(r0), len(x)))
         for j in range(len(x)):
@@ -177,12 +192,15 @@ def fit(G, miss, half, today):
             J[:, j] = (resid(xx) - r0) / 1e-4
         step = np.linalg.lstsq(J, -r0, rcond=None)[0]
         x += step
-        if np.abs(step).max() < 1e-6:
+        if np.abs(step).max() < 1e-5:
             break
     s, t = pred(x)
     recent = age <= 21
-    return T, unpack(x), LP, {'spread_miss': round(float(np.abs(s - sc)[recent].mean()), 2),
-                              'total_miss': round(float(np.abs(t - tc)[recent].mean()), 2), 'games': len(G)}
+    o, d, p, L, hca, a1, a2, own = unpack(x)
+    price = {k: (a1 * v + a2 * v * v + (own[PI[k]] if k in PI else 0.0)) * LP / 100 for k, v in val.items() if v > 0}
+    return T, (o, d, p, L, hca), LP, price, {'spread_miss': round(float(np.abs(s - sc)[recent].mean()), 2),
+                                             'total_miss': round(float(np.abs(t - tc)[recent].mean()), 2), 'games': len(G),
+                                             'curve': [round(float(a1), 3), round(float(a2), 3)]}
 
 
 def main():
@@ -194,17 +212,20 @@ def main():
     today = datetime.now(ZoneInfo('America/New_York')).date()
     G = load_games()
     pl, val = player_values(G)
-    miss, names = absences(G, pl, val)
-    T, (o, d, p, L, hca, ao, ad), LP, check = fit(G, miss, a.half_life, today)
-    per_unit = (ao + ad) * LP / 100
-    stars = sorted(((k, v) for k, v in val.items() if v > 0), key=lambda kv: -kv[1])[:30]
+    miss = absences(G, pl, val)
+    T, (o, d, p, L, hca), LP, price, check = fit(G, miss, val, a.half_life, today)
+    nmiss = defaultdict(int)
+    for v in miss.values():
+        for k in v:
+            nmiss[k] += 1
+    stars = sorted(price.items(), key=lambda kv: -kv[1])[:60]
     doc = {
         'updated': today.isoformat(), 'through': G[-1]['date'], 'league': a.league, 'half_life_days': a.half_life,
         'home_pts': round(float(hca * LP / 100), 2), 'fit_last_3_weeks': check,
-        'absence_pts_per_unit': round(float(per_unit), 2),
         'teams': {t: {'o': round(float(a.league + o[i]), 1), 'd': round(float(a.league + d[i]), 1),
                       'n': round(float(o[i] - d[i]), 1), 'p': round(float(LP + p[i]), 1)} for i, t in enumerate(T)},
-        'stars': [{'team': k[0], 'name': pl[k]['name'], 'pts': round(float(v * per_unit), 1)} for k, v in stars],
+        'stars': [{'team': k[0], 'name': pl[k]['name'], 'pts': round(float(v), 1), 'missed': nmiss.get(k, 0),
+                   'mpg': round(pl[k]['min'] / pl[k]['g'], 1)} for k, v in stars],
         'note': 'ORTG/DRTG/net from closing spreads and totals (recent games weighted, full strength, league set to '
                 f'{a.league:g}); pace mostly from actual possessions, since totals cannot separate pace from efficiency.',
     }
