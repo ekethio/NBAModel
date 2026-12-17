@@ -10,6 +10,7 @@ ESPN game summaries are cached in `boards/.cache` (ignored by git).
 | `score_state.py --out DIR --last OLD.csv` | `score_state.csv` (2025-26 columns carried over from `--last`) |
 | `slate.py --out FILE [--date YYYY-MM-DD]` | the Priors Board `slate/next` doc |
 | `site_ratings.py --out FILE` | the Priors Board `ref/site` doc (the website's opponent-adjusted ratings, reference only) |
+| `market_ratings.py --out FILE` | the Priors Board `ref/market` doc (ratings implied by closing lines, reference only) |
 
 `board.json` holds each team's projected pace and defensive tempo rating from the Priors Board:
 `{"ATL": {"p": 103.4, "def_tts": 0.1}, ...}`.
