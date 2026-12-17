@@ -53,8 +53,10 @@ def clock_secs(s):
     return float(s)
 
 
-def possessions(s):
-    """[(offense abbreviation, time to shot, start type, offense's lead when it began)] for one game."""
+def possessions(s, index=False):
+    """[(offense abbreviation, time to shot, start type, offense's lead when it began)] for one game.
+    With index=True each tuple also carries the position of the play that started the possession in the
+    game's plays sorted by sequence number (for lineups on the floor)."""
     comp = s['header']['competitions'][0]
     abbr = {c['team']['id']: c['team']['abbreviation'] for c in comp['competitors']}
     side = {c['team']['id']: c['homeAway'] for c in comp['competitors']}
@@ -126,7 +128,7 @@ def possessions(s):
         if late or blowout or not (0 <= tts <= 24):
             continue
         lead = diff if side[fga['team']] == 'home' else -diff
-        out.append((abbr[fga['team']], tts, group, lead))
+        out.append((abbr[fga['team']], tts, group, lead, i) if index else (abbr[fga['team']], tts, group, lead))
     return out
 
 

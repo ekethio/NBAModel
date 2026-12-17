@@ -11,6 +11,7 @@ ESPN game summaries are cached in `boards/.cache` (ignored by git).
 | `slate.py --out FILE [--date YYYY-MM-DD]` | the Priors Board `slate/next` doc |
 | `site_ratings.py --out FILE` | the Priors Board `ref/site` doc (the website's opponent-adjusted ratings, reference only) |
 | `market_ratings.py --out FILE` | the Priors Board `ref/market` doc (ratings implied by closing lines, reference only) |
+| `onoff.py --out FILE` | player time-to-shot on / off this season (Rotation Builder "TTS on / off, 2026-27"), from lineups tracked through play-by-play |
 
 `board.json` holds each team's projected pace and defensive tempo rating from the Priors Board:
 `{"ATL": {"p": 103.4, "def_tts": 0.1}, ...}`.
