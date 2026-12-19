@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-18 23:13 ET",
- "today": "2026-12-18",
+ "updatedAt": "2026-12-19 14:11 ET",
+ "today": "2026-12-19",
  "models": {
   "A": {
    "record": {
@@ -16,6 +16,16 @@
     "units": 4.18
    },
    "history": [
+    {
+     "id": "401910148",
+     "date": "2026-12-19",
+     "tip": "2026-12-20T02:00Z",
+     "matchup": "LAL @ DEN",
+     "side": "Under",
+     "line": 232.5,
+     "posted": "2026-12-19 14:11 ET",
+     "passed": true
+    },
     {
      "id": "401910134",
      "date": "2026-12-18",
@@ -457,6 +467,26 @@
     "units": 7.36
    },
    "history": [
+    {
+     "id": "401910148",
+     "date": "2026-12-19",
+     "tip": "2026-12-20T02:00Z",
+     "matchup": "LAL @ DEN",
+     "side": "Under",
+     "line": 232.5,
+     "posted": "2026-12-19 14:11 ET",
+     "passed": true
+    },
+    {
+     "id": "401910147",
+     "date": "2026-12-19",
+     "tip": "2026-12-20T01:00Z",
+     "matchup": "CHI @ DAL",
+     "side": "Under",
+     "line": 226.5,
+     "posted": "2026-12-19 14:11 ET",
+     "passed": true
+    },
     {
      "id": "401910134",
      "date": "2026-12-18",
