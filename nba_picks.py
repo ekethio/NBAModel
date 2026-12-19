@@ -1,4 +1,5 @@
 import requests
+import sys
 import json
 import os
 import re
@@ -173,7 +174,8 @@ while cur <= today:
         status = comp.get('status', ev.get('status', {})).get('type', {})
         info = {'date': cur.isoformat(), 'tip': ev.get('date', ''),
                 'home': home['team']['abbreviation'], 'away': away['team']['abbreviation'],
-                'home_score': int(home.get('score') or 0), 'away_score': int(away.get('score') or 0)}
+                'home_score': int(home.get('score') or 0), 'away_score': int(away.get('score') or 0),
+                'periods': comp.get('status', {}).get('period')}
         if status.get('completed'):
             g = games.get(ev['id'])
             if g is None or 'tts' not in g:
@@ -187,7 +189,7 @@ while cur <= today:
                     print(f"  Summary failed for {ev['id']}: {e}")
                 games[ev['id']] = info
             else:
-                g.update({k: info[k] for k in ('home_score', 'away_score')})
+                g.update({k: info[k] for k in ('home_score', 'away_score', 'periods') if info[k] is not None})
         elif cur == today and status.get('state') == 'pre':
             odds = (comp.get('odds') or [{}])[0]
             info['id'] = ev['id']
@@ -418,6 +420,45 @@ for p in history.values():
         p['result'] = 'P' if cover == 0 else 'W' if cover > 0 else 'L'
 hist = sorted(history.values(), key=lambda p: (p['date'], p['tip']), reverse=True)
 models['R'] = {'record': record(hist), 'passed_record': {'w': 0, 'l': 0, 'p': 0, 'units': 0}, 'history': hist, 'watch': []}
+
+# ── Letdown fade: bet against a team in a letdown spot (spread) ──────────────────
+# An above-average team right after a close win (3 or less, or OT) over a top-10 team, or a clearly good team on the
+# second night of a back-to-back at home. Rules and backtests: boards/letdown.py.
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'boards'))
+import letdown  # noqa: E402
+history = {p['id']: p for p in old.get('L', {}).get('history', [])}
+items = sorted(((gid, g) for gid, g in games.items() if g.get('home_score') or g.get('away_score')), key=lambda x: x[1]['tip'])
+marg_l, last_l = letdown.state(items)
+for g in upcoming:
+    spots = {t: letdown.spot(t, t == g['home'], today, marg_l, last_l) for t in (g['home'], g['away'])}
+    faded = [t for t, s_ in spots.items() if s_]
+    if len(faded) != 1:
+        continue
+    bad = faded[0]
+    team = g['away'] if bad == g['home'] else g['home']
+    hs = g.get('home_spread')
+    spread = None if hs is None else (hs if team == g['home'] else -hs)
+    print(f"  Letdown: fade {bad} ({spots[bad]}) -> {team} {spread}")
+    p = history.get(g['id'])
+    if p is None:
+        history[g['id']] = {'id': g['id'], 'date': g['date'], 'tip': g['tip'], 'matchup': f"{g['away']} @ {g['home']}",
+                            'side': team, 'team': team, 'faded': bad, 'reason': spots[bad], 'spread': spread,
+                            'line': None if spread is None else f"{spread:+g}", 'posted': now, 'passed': False}
+    elif p.get('spread') is None and spread is not None:
+        p['spread'], p['line'] = spread, f"{spread:+g}"
+for p in history.values():
+    g = games.get(p['id'])
+    if g is None or p.get('result') or not (g['home_score'] or g['away_score']):
+        continue
+    margin = (g['home_score'] - g['away_score']) * (1 if p['team'] == g['home'] else -1)
+    p['final'] = f"{g['away_score']}-{g['home_score']}"
+    if p.get('spread') is None:
+        p['result'] = 'No line'
+    else:
+        cover = margin + p['spread']
+        p['result'] = 'P' if cover == 0 else 'W' if cover > 0 else 'L'
+hist = sorted(history.values(), key=lambda p: (p['date'], p['tip']), reverse=True)
+models['L'] = {'record': record(hist), 'passed_record': {'w': 0, 'l': 0, 'p': 0, 'units': 0}, 'history': hist, 'watch': []}
 
 with open(PICKS_FILE, 'w') as f:
     json.dump({'updatedAt': now, 'today': today.isoformat(), 'models': models}, f, indent=1)
