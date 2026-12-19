@@ -1,10 +1,11 @@
 name: Market Log
 
 on:
-  # Every 20 minutes from about 9 AM to 11 PM ET; rows are written only when a line or injury status changes
-  schedule:
-    - cron: '*/20 14-23 * * *'
-    - cron: '*/20 0-4 * * *'
+  # Manual only for now. To log automatically every 20 minutes from about 9 AM to 11 PM ET (rows are written only
+  # when a line or injury status changes), add:
+  #   schedule:
+  #     - cron: '*/20 14-23 * * *'
+  #     - cron: '*/20 0-4 * * *'
   workflow_dispatch:
 
 concurrency:
