@@ -423,7 +423,7 @@ models['R'] = {'record': record(hist), 'passed_record': {'w': 0, 'l': 0, 'p': 0,
 
 # ── Letdown fade: bet against a team in a letdown spot (spread) ──────────────────
 # An above-average team right after a close win (3 or less, or OT) over a top-10 team, or a clearly good team on the
-# second night of a back-to-back at home. Rules and backtests: boards/letdown.py.
+# second night of a back-to-back with both games at home. Rules and backtests: boards/letdown.py.
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'boards'))
 import letdown  # noqa: E402
 history = {p['id']: p for p in old.get('L', {}).get('history', [])}
