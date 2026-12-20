@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19 19:02 ET",
- "today": "2026-12-19",
+ "updatedAt": "2026-12-20 14:25 ET",
+ "today": "2026-12-20",
  "models": {
   "A": {
    "record": {
@@ -10,12 +10,32 @@
     "units": -1.55
    },
    "passed_record": {
-    "w": 9,
+    "w": 10,
     "l": 4,
     "p": 0,
-    "units": 4.18
+    "units": 5.09
    },
    "history": [
+    {
+     "id": "401910157",
+     "date": "2026-12-20",
+     "tip": "2026-12-21T01:00Z",
+     "matchup": "GS @ MIL",
+     "side": "Over",
+     "line": 232.5,
+     "posted": "2026-12-20 14:25 ET",
+     "passed": true
+    },
+    {
+     "id": "401910149",
+     "date": "2026-12-20",
+     "tip": "2026-12-20T20:00Z",
+     "matchup": "WSH @ BKN",
+     "side": "Over",
+     "line": 224.5,
+     "posted": "2026-12-20 14:25 ET",
+     "passed": true
+    },
     {
      "id": "401910148",
      "date": "2026-12-19",
@@ -24,7 +44,9 @@
      "side": "Under",
      "line": 232.5,
      "posted": "2026-12-19 14:11 ET",
-     "passed": true
+     "passed": true,
+     "final": 220,
+     "result": "W"
     },
     {
      "id": "401910134",
@@ -352,16 +374,6 @@
      "won": false
     },
     {
-     "team": "DEN",
-     "status": "triggered",
-     "side": "Under",
-     "last": 0.92,
-     "prev": 1.01,
-     "last_date": "2026-12-17",
-     "last_opp": "ATL",
-     "won": false
-    },
-    {
      "team": "MIL",
      "status": "triggered",
      "side": "Over",
@@ -372,13 +384,13 @@
      "won": false
     },
     {
-     "team": "POR",
+     "team": "LAL",
      "status": "one game",
      "side": "Under",
-     "last": 1.35,
-     "prev": 0.61,
-     "last_date": "2026-12-17",
-     "last_opp": "IND",
+     "last": 2.24,
+     "prev": -0.24,
+     "last_date": "2026-12-19",
+     "last_opp": "DEN",
      "won": true
     },
     {
@@ -412,16 +424,6 @@
      "won": true
     },
     {
-     "team": "ORL",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.96,
-     "prev": -0.37,
-     "last_date": "2026-12-18",
-     "last_opp": "BKN",
-     "won": true
-    },
-    {
      "team": "BOS",
      "status": "one game",
      "side": "Over",
@@ -450,6 +452,16 @@
      "last_date": "2026-12-18",
      "last_opp": "CLE",
      "won": true
+    },
+    {
+     "team": "ORL",
+     "status": "one game",
+     "side": "Under",
+     "last": 0.81,
+     "prev": -0.79,
+     "last_date": "2026-12-19",
+     "last_opp": "ATL",
+     "won": false
     }
    ]
   },
@@ -461,12 +473,32 @@
     "units": 1.18
    },
    "passed_record": {
-    "w": 18,
-    "l": 9,
+    "w": 19,
+    "l": 10,
     "p": 0,
-    "units": 7.36
+    "units": 7.27
    },
    "history": [
+    {
+     "id": "401910157",
+     "date": "2026-12-20",
+     "tip": "2026-12-21T01:00Z",
+     "matchup": "GS @ MIL",
+     "side": "Over",
+     "line": 232.5,
+     "posted": "2026-12-20 14:25 ET",
+     "passed": true
+    },
+    {
+     "id": "401910149",
+     "date": "2026-12-20",
+     "tip": "2026-12-20T20:00Z",
+     "matchup": "WSH @ BKN",
+     "side": "Over",
+     "line": 224.5,
+     "posted": "2026-12-20 14:25 ET",
+     "passed": true
+    },
     {
      "id": "401910148",
      "date": "2026-12-19",
@@ -475,7 +507,9 @@
      "side": "Under",
      "line": 232.5,
      "posted": "2026-12-19 14:11 ET",
-     "passed": true
+     "passed": true,
+     "final": 220,
+     "result": "W"
     },
     {
      "id": "401910147",
@@ -485,7 +519,9 @@
      "side": "Under",
      "line": 226.5,
      "posted": "2026-12-19 14:11 ET",
-     "passed": true
+     "passed": true,
+     "final": 235,
+     "result": "L"
     },
     {
      "id": "401910134",
@@ -1027,24 +1063,14 @@
      "won": false
     },
     {
-     "team": "DEN",
-     "status": "triggered",
+     "team": "LAL",
+     "status": "one game",
      "side": "Under",
-     "last": 0.85,
-     "prev": 0.93,
-     "last_date": "2026-12-17",
-     "last_opp": "ATL",
-     "won": false
-    },
-    {
-     "team": "DAL",
-     "status": "triggered",
-     "side": "Under",
-     "last": 0.84,
-     "prev": 1.69,
-     "last_date": "2026-12-17",
-     "last_opp": "PHI",
-     "won": false
+     "last": 2.64,
+     "prev": 0.16,
+     "last_date": "2026-12-19",
+     "last_opp": "DEN",
+     "won": true
     },
     {
      "team": "UTAH",
@@ -1057,16 +1083,6 @@
      "won": false
     },
     {
-     "team": "POR",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.48,
-     "prev": 0.74,
-     "last_date": "2026-12-17",
-     "last_opp": "IND",
-     "won": true
-    },
-    {
      "team": "WSH",
      "status": "one game",
      "side": "Under",
@@ -1074,26 +1090,6 @@
      "prev": -0.82,
      "last_date": "2026-12-18",
      "last_opp": "NY",
-     "won": true
-    },
-    {
-     "team": "ORL",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.93,
-     "prev": -0.34,
-     "last_date": "2026-12-18",
-     "last_opp": "BKN",
-     "won": true
-    },
-    {
-     "team": "ATL",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.86,
-     "prev": -0.76,
-     "last_date": "2026-12-17",
-     "last_opp": "DEN",
      "won": true
     },
     {
@@ -1219,7 +1215,7 @@
    "fastest": [
     {
      "team": "ATL",
-     "gap": -1.09
+     "gap": -1.08
     },
     {
      "team": "MIA",
@@ -1227,11 +1223,11 @@
     },
     {
      "team": "CHI",
-     "gap": -0.44
+     "gap": -0.43
     },
     {
      "team": "MEM",
-     "gap": -0.4
+     "gap": -0.41
     },
     {
      "team": "POR",
@@ -1242,9 +1238,9 @@
   "R": {
    "record": {
     "w": 10,
-    "l": 10,
+    "l": 12,
     "p": 0,
-    "units": -0.91
+    "units": -2.91
    },
    "passed_record": {
     "w": 0,
@@ -1263,7 +1259,9 @@
      "spread": 6.5,
      "line": "+6.5",
      "posted": "2026-12-19 (current line)",
-     "passed": false
+     "passed": false,
+     "final": "107-128",
+     "result": "L"
     },
     {
      "id": "401910145",
@@ -1275,7 +1273,9 @@
      "spread": 4.5,
      "line": "+4.5",
      "posted": "2026-12-19 (current line)",
-     "passed": false
+     "passed": false,
+     "final": "119-108",
+     "result": "L"
     },
     {
      "id": "401910141",
