@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21 17:40 ET",
+ "updatedAt": "2026-12-21 21:41 ET",
  "today": "2026-12-21",
  "models": {
   "A": {
@@ -388,6 +388,46 @@
      "won": true
     },
     {
+     "team": "ORL",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.76,
+     "prev": 0.81,
+     "last_date": "2026-12-21",
+     "last_opp": "SAC",
+     "won": true
+    },
+    {
+     "team": "CLE",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.7,
+     "prev": -0.33,
+     "last_date": "2026-12-21",
+     "last_opp": "NY",
+     "won": true
+    },
+    {
+     "team": "CHA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.31,
+     "prev": 0.33,
+     "last_date": "2026-12-21",
+     "last_opp": "PHI",
+     "won": true
+    },
+    {
+     "team": "PHI",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.95,
+     "prev": -0.67,
+     "last_date": "2026-12-21",
+     "last_opp": "CHA",
+     "won": false
+    },
+    {
      "team": "BOS",
      "status": "one game",
      "side": "Under",
@@ -396,16 +436,6 @@
      "last_date": "2026-12-20",
      "last_opp": "DET",
      "won": true
-    },
-    {
-     "team": "ORL",
-     "status": "one game",
-     "side": "Under",
-     "last": 0.81,
-     "prev": -0.79,
-     "last_date": "2026-12-19",
-     "last_opp": "ATL",
-     "won": false
     },
     {
      "team": "MIA",
@@ -1021,6 +1051,26 @@
      "won": true
     },
     {
+     "team": "ORL",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.74,
+     "prev": 0.82,
+     "last_date": "2026-12-21",
+     "last_opp": "SAC",
+     "won": true
+    },
+    {
+     "team": "CLE",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.57,
+     "prev": -0.46,
+     "last_date": "2026-12-21",
+     "last_opp": "NY",
+     "won": true
+    },
+    {
      "team": "BOS",
      "status": "one game",
      "side": "Under",
@@ -1029,6 +1079,36 @@
      "last_date": "2026-12-20",
      "last_opp": "DET",
      "won": true
+    },
+    {
+     "team": "CHA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.11,
+     "prev": 0.13,
+     "last_date": "2026-12-21",
+     "last_opp": "PHI",
+     "won": true
+    },
+    {
+     "team": "NY",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.03,
+     "prev": 0.38,
+     "last_date": "2026-12-21",
+     "last_opp": "CLE",
+     "won": false
+    },
+    {
+     "team": "PHI",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.87,
+     "prev": -0.59,
+     "last_date": "2026-12-21",
+     "last_opp": "CHA",
+     "won": false
     }
    ]
   },
@@ -1141,7 +1221,7 @@
     },
     {
      "team": "CHI",
-     "gap": -0.43
+     "gap": -0.44
     },
     {
      "team": "MEM",
