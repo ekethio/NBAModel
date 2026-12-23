@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22 20:25 ET",
- "today": "2026-12-22",
+ "updatedAt": "2026-12-23 15:47 ET",
+ "today": "2026-12-23",
  "models": {
   "A": {
    "record": {
@@ -367,16 +367,6 @@
     }
    ],
    "watch": [
-    {
-     "team": "OKC",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.89,
-     "prev": -0.11,
-     "last_date": "2026-12-20",
-     "last_opp": "ATL",
-     "won": true
-    },
     {
      "team": "ORL",
      "status": "one game",
@@ -1031,16 +1021,6 @@
    ],
    "watch": [
     {
-     "team": "OKC",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.78,
-     "prev": -0.23,
-     "last_date": "2026-12-20",
-     "last_opp": "ATL",
-     "won": true
-    },
-    {
      "team": "ORL",
      "status": "one game",
      "side": "Over",
@@ -1136,6 +1116,16 @@
     "units": 0
    },
    "history": [
+    {
+     "id": "401910177",
+     "date": "2026-12-23",
+     "tip": "2026-12-24T00:30Z",
+     "matchup": "CHI @ MIA",
+     "side": "Over",
+     "line": 236.5,
+     "posted": "2026-12-23 15:47 ET",
+     "passed": false
+    },
     {
      "id": "401910163",
      "date": "2026-12-21",
@@ -1572,10 +1562,10 @@
   },
   "L": {
    "record": {
-    "w": 9,
+    "w": 10,
     "l": 8,
     "p": 0,
-    "units": 0.18
+    "units": 1.09
    },
    "passed_record": {
     "w": 0,
@@ -1584,6 +1574,20 @@
     "units": 0
    },
    "history": [
+    {
+     "id": "401910175",
+     "date": "2026-12-23",
+     "tip": "2026-12-24T00:30Z",
+     "matchup": "POR @ BOS",
+     "side": "POR",
+     "team": "POR",
+     "faded": "BOS",
+     "reason": "close win over DET (#7)",
+     "spread": 10.5,
+     "line": "+10.5",
+     "posted": "2026-12-23 15:47 ET",
+     "passed": false
+    },
     {
      "id": "401910169",
      "date": "2026-12-22",
@@ -1596,7 +1600,9 @@
      "spread": -1.5,
      "line": "-1.5",
      "posted": "2026-12-22 02:30 ET",
-     "passed": false
+     "passed": false,
+     "final": "102-109",
+     "result": "W"
     },
     {
      "id": "401910163",
