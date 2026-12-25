@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24 20:22 ET",
- "today": "2026-12-24",
+ "updatedAt": "2026-12-25 01:47 ET",
+ "today": "2026-12-25",
  "models": {
   "A": {
    "record": {
@@ -16,6 +16,36 @@
     "units": 3.09
    },
    "history": [
+    {
+     "id": "401909101",
+     "date": "2026-12-25",
+     "tip": "2026-12-26T03:30Z",
+     "matchup": "DEN @ GS",
+     "side": "Over",
+     "line": 233.5,
+     "posted": "2026-12-25 01:47 ET",
+     "passed": false
+    },
+    {
+     "id": "401909099",
+     "date": "2026-12-25",
+     "tip": "2026-12-25T22:00Z",
+     "matchup": "PHI @ LAL",
+     "side": "Over",
+     "line": 219.5,
+     "posted": "2026-12-25 01:47 ET",
+     "passed": true
+    },
+    {
+     "id": "401909097",
+     "date": "2026-12-25",
+     "tip": "2026-12-25T17:00Z",
+     "matchup": "SA @ NY",
+     "side": "Over",
+     "line": 212.5,
+     "posted": "2026-12-25 01:47 ET",
+     "passed": true
+    },
     {
      "id": "401910157",
      "date": "2026-12-20",
@@ -493,6 +523,26 @@
     "units": 5.27
    },
    "history": [
+    {
+     "id": "401909099",
+     "date": "2026-12-25",
+     "tip": "2026-12-25T22:00Z",
+     "matchup": "PHI @ LAL",
+     "side": "Over",
+     "line": 219.5,
+     "posted": "2026-12-25 01:47 ET",
+     "passed": true
+    },
+    {
+     "id": "401909097",
+     "date": "2026-12-25",
+     "tip": "2026-12-25T17:00Z",
+     "matchup": "SA @ NY",
+     "side": "Over",
+     "line": 212.5,
+     "posted": "2026-12-25 01:47 ET",
+     "passed": true
+    },
     {
      "id": "401910157",
      "date": "2026-12-20",
@@ -1626,6 +1676,20 @@
     "units": 0
    },
    "history": [
+    {
+     "id": "401909098",
+     "date": "2026-12-25",
+     "tip": "2026-12-25T19:30Z",
+     "matchup": "MIA @ BOS",
+     "side": "MIA",
+     "team": "MIA",
+     "faded": "BOS",
+     "reason": "close win over POR (#10)",
+     "spread": 6.5,
+     "line": "+6.5",
+     "posted": "2026-12-25 01:47 ET",
+     "passed": false
+    },
     {
      "id": "401910175",
      "date": "2026-12-23",
