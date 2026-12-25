@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25 01:47 ET",
+ "updatedAt": "2026-12-25 15:42 ET",
  "today": "2026-12-25",
  "models": {
   "A": {
@@ -11,9 +11,9 @@
    },
    "passed_record": {
     "w": 10,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "units": 3.09
+    "units": 2.09
    },
    "history": [
     {
@@ -44,7 +44,9 @@
      "side": "Over",
      "line": 212.5,
      "posted": "2026-12-25 01:47 ET",
-     "passed": true
+     "passed": true,
+     "final": 184,
+     "result": "L"
     },
     {
      "id": "401910157",
@@ -408,16 +410,6 @@
      "won": false
     },
     {
-     "team": "NY",
-     "status": "triggered",
-     "side": "Over",
-     "last": -1.29,
-     "prev": -0.88,
-     "last_date": "2026-12-23",
-     "last_opp": "UTAH",
-     "won": false
-    },
-    {
      "team": "DEN",
      "status": "triggered",
      "side": "Over",
@@ -518,9 +510,9 @@
    },
    "passed_record": {
     "w": 19,
-    "l": 12,
+    "l": 13,
     "p": 0,
-    "units": 5.27
+    "units": 4.27
    },
    "history": [
     {
@@ -541,7 +533,9 @@
      "side": "Over",
      "line": 212.5,
      "posted": "2026-12-25 01:47 ET",
-     "passed": true
+     "passed": true,
+     "final": 184,
+     "result": "L"
     },
     {
      "id": "401910157",
@@ -1121,16 +1115,6 @@
      "won": false
     },
     {
-     "team": "NY",
-     "status": "triggered",
-     "side": "Over",
-     "last": -1.7,
-     "prev": -1.28,
-     "last_date": "2026-12-23",
-     "last_opp": "UTAH",
-     "won": false
-    },
-    {
      "team": "HOU",
      "status": "one game",
      "side": "Under",
@@ -1329,7 +1313,7 @@
     },
     {
      "team": "CHI",
-     "gap": -0.4
+     "gap": -0.41
     },
     {
      "team": "POR",
