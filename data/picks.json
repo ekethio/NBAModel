@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-25 20:13 ET",
- "today": "2026-12-25",
+ "updatedAt": "2026-12-26 10:22 ET",
+ "today": "2026-12-26",
  "models": {
   "A": {
    "record": {
     "w": 6,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "units": -1.55
+    "units": -2.55
    },
    "passed_record": {
     "w": 11,
@@ -17,6 +17,16 @@
    },
    "history": [
     {
+     "id": "401910194",
+     "date": "2026-12-26",
+     "tip": "2026-12-27T03:30Z",
+     "matchup": "MEM @ LAC",
+     "side": "Over",
+     "line": 219.5,
+     "posted": "2026-12-26 10:22 ET",
+     "passed": false
+    },
+    {
      "id": "401909101",
      "date": "2026-12-25",
      "tip": "2026-12-26T03:30Z",
@@ -24,7 +34,9 @@
      "side": "Over",
      "line": 233.5,
      "posted": "2026-12-25 01:47 ET",
-     "passed": false
+     "passed": false,
+     "final": 224,
+     "result": "L"
     },
     {
      "id": "401909099",
@@ -412,16 +424,6 @@
      "won": true
     },
     {
-     "team": "DEN",
-     "status": "triggered",
-     "side": "Over",
-     "last": -0.83,
-     "prev": -1.29,
-     "last_date": "2026-12-23",
-     "last_opp": "LAL",
-     "won": true
-    },
-    {
      "team": "MEM",
      "status": "triggered",
      "side": "Over",
@@ -470,16 +472,6 @@
      "last_date": "2026-12-23",
      "last_opp": "MIA",
      "won": true
-    },
-    {
-     "team": "GS",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.99,
-     "prev": 0.57,
-     "last_date": "2026-12-23",
-     "last_opp": "LAC",
-     "won": false
     },
     {
      "team": "PHX",
@@ -1139,16 +1131,6 @@
      "won": false
     },
     {
-     "team": "GS",
-     "status": "one game",
-     "side": "Over",
-     "last": -1.35,
-     "prev": 0.22,
-     "last_date": "2026-12-23",
-     "last_opp": "LAC",
-     "won": false
-    },
-    {
      "team": "TOR",
      "status": "one game",
      "side": "Under",
@@ -1177,16 +1159,6 @@
      "last_date": "2026-12-23",
      "last_opp": "IND",
      "won": false
-    },
-    {
-     "team": "DEN",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.8,
-     "prev": -1.26,
-     "last_date": "2026-12-23",
-     "last_opp": "LAL",
-     "won": true
     }
    ]
   },
@@ -1339,6 +1311,18 @@
     "units": 0
    },
    "history": [
+    {
+     "id": "401910188",
+     "date": "2026-12-26",
+     "tip": "2026-12-26T20:30Z",
+     "matchup": "CHA @ ATL",
+     "side": "CHA",
+     "team": "CHA",
+     "spread": 5.5,
+     "line": "+5.5",
+     "posted": "2026-12-26 10:22 ET",
+     "passed": false
+    },
     {
      "id": "401910147",
      "date": "2026-12-19",
