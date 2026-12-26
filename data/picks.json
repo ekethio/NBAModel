@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25 15:42 ET",
+ "updatedAt": "2026-12-25 20:13 ET",
  "today": "2026-12-25",
  "models": {
   "A": {
@@ -10,10 +10,10 @@
     "units": -1.55
    },
    "passed_record": {
-    "w": 10,
+    "w": 11,
     "l": 7,
     "p": 0,
-    "units": 2.09
+    "units": 3.0
    },
    "history": [
     {
@@ -34,7 +34,9 @@
      "side": "Over",
      "line": 219.5,
      "posted": "2026-12-25 01:47 ET",
-     "passed": true
+     "passed": true,
+     "final": 230,
+     "result": "W"
     },
     {
      "id": "401909097",
@@ -403,11 +405,11 @@
      "team": "PHI",
      "status": "triggered",
      "side": "Over",
-     "last": -2.24,
-     "prev": -0.88,
-     "last_date": "2026-12-23",
-     "last_opp": "HOU",
-     "won": false
+     "last": -0.92,
+     "prev": -2.09,
+     "last_date": "2026-12-25",
+     "last_opp": "LAL",
+     "won": true
     },
     {
      "team": "DEN",
@@ -509,10 +511,10 @@
     "units": 1.18
    },
    "passed_record": {
-    "w": 19,
+    "w": 20,
     "l": 13,
     "p": 0,
-    "units": 4.27
+    "units": 5.18
    },
    "history": [
     {
@@ -523,7 +525,9 @@
      "side": "Over",
      "line": 219.5,
      "posted": "2026-12-25 01:47 ET",
-     "passed": true
+     "passed": true,
+     "final": 230,
+     "result": "W"
     },
     {
      "id": "401909097",
@@ -1108,11 +1112,11 @@
      "team": "PHI",
      "status": "triggered",
      "side": "Over",
-     "last": -2.18,
-     "prev": -0.82,
-     "last_date": "2026-12-23",
-     "last_opp": "HOU",
-     "won": false
+     "last": -0.89,
+     "prev": -2.07,
+     "last_date": "2026-12-25",
+     "last_opp": "LAL",
+     "won": true
     },
     {
      "team": "HOU",
@@ -1305,7 +1309,7 @@
     },
     {
      "team": "MIA",
-     "gap": -0.83
+     "gap": -0.82
     },
     {
      "team": "MEM",
@@ -1649,9 +1653,9 @@
   "L": {
    "record": {
     "w": 11,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "units": 2.0
+    "units": 1.0
    },
    "passed_record": {
     "w": 0,
@@ -1672,7 +1676,9 @@
      "spread": 6.5,
      "line": "+6.5",
      "posted": "2026-12-25 01:47 ET",
-     "passed": false
+     "passed": false,
+     "final": "85-131",
+     "result": "L"
     },
     {
      "id": "401910175",
