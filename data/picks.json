@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26 14:30 ET",
+ "updatedAt": "2026-12-26 19:52 ET",
  "today": "2026-12-26",
  "models": {
   "A": {
@@ -444,6 +444,26 @@
      "won": true
     },
     {
+     "team": "CHA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.65,
+     "prev": 0.24,
+     "last_date": "2026-12-26",
+     "last_opp": "ATL",
+     "won": true
+    },
+    {
+     "team": "POR",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.42,
+     "prev": 0.81,
+     "last_date": "2026-12-26",
+     "last_opp": "WSH",
+     "won": false
+    },
+    {
      "team": "TOR",
      "status": "one game",
      "side": "Under",
@@ -482,16 +502,6 @@
      "last_date": "2026-12-23",
      "last_opp": "IND",
      "won": false
-    },
-    {
-     "team": "ATL",
-     "status": "one game",
-     "side": "Under",
-     "last": 0.8,
-     "prev": -0.6,
-     "last_date": "2026-12-23",
-     "last_opp": "DET",
-     "won": true
     }
    ]
   },
@@ -1121,6 +1131,26 @@
      "won": true
     },
     {
+     "team": "POR",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.7,
+     "prev": 0.54,
+     "last_date": "2026-12-26",
+     "last_opp": "WSH",
+     "won": false
+    },
+    {
+     "team": "CHA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.62,
+     "prev": 0.21,
+     "last_date": "2026-12-26",
+     "last_opp": "ATL",
+     "won": true
+    },
+    {
      "team": "DET",
      "status": "one game",
      "side": "Under",
@@ -1277,7 +1307,7 @@
    "fastest": [
     {
      "team": "ATL",
-     "gap": -1.06
+     "gap": -1.05
     },
     {
      "team": "MIA",
@@ -1293,16 +1323,16 @@
     },
     {
      "team": "POR",
-     "gap": -0.23
+     "gap": -0.27
     }
    ]
   },
   "R": {
    "record": {
-    "w": 10,
+    "w": 11,
     "l": 12,
     "p": 0,
-    "units": -2.91
+    "units": -2.0
    },
    "passed_record": {
     "w": 0,
@@ -1321,7 +1351,9 @@
      "spread": 5.5,
      "line": "+5.5",
      "posted": "2026-12-26 10:22 ET",
-     "passed": false
+     "passed": false,
+     "final": "111-107",
+     "result": "W"
     },
     {
      "id": "401910147",
