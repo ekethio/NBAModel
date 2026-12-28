@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-27 20:11 ET",
- "today": "2026-12-27",
+ "updatedAt": "2026-12-28 11:05 ET",
+ "today": "2026-12-28",
  "models": {
   "A": {
    "record": {
-    "w": 7,
+    "w": 9,
     "l": 8,
     "p": 0,
-    "units": -1.64
+    "units": 0.18
    },
    "passed_record": {
     "w": 11,
@@ -24,7 +24,9 @@
      "side": "Over",
      "line": 220.5,
      "posted": "2026-12-27 13:42 ET",
-     "passed": false
+     "passed": false,
+     "final": 236,
+     "result": "W"
     },
     {
      "id": "401910201",
@@ -34,7 +36,9 @@
      "side": "Under",
      "line": 218.5,
      "posted": "2026-12-27 13:42 ET",
-     "passed": false
+     "passed": false,
+     "final": 201,
+     "result": "W"
     },
     {
      "id": "401910194",
@@ -436,33 +440,23 @@
    ],
    "watch": [
     {
-     "team": "DET",
+     "team": "CHA",
      "status": "triggered",
      "side": "Under",
-     "last": 1.5,
-     "prev": 1.25,
-     "last_date": "2026-12-26",
-     "last_opp": "CHI",
+     "last": 1.62,
+     "prev": 1.68,
+     "last_date": "2026-12-27",
+     "last_opp": "MIA",
      "won": true
     },
     {
-     "team": "PHI",
-     "status": "triggered",
-     "side": "Over",
-     "last": -0.92,
-     "prev": -2.09,
-     "last_date": "2026-12-25",
-     "last_opp": "LAL",
-     "won": true
-    },
-    {
-     "team": "CHA",
+     "team": "LAL",
      "status": "one game",
      "side": "Under",
-     "last": 1.65,
-     "prev": 0.24,
-     "last_date": "2026-12-26",
-     "last_opp": "ATL",
+     "last": 2.15,
+     "prev": -0.31,
+     "last_date": "2026-12-27",
+     "last_opp": "MEM",
      "won": true
     },
     {
@@ -476,14 +470,24 @@
      "won": true
     },
     {
-     "team": "POR",
+     "team": "ORL",
      "status": "one game",
-     "side": "Over",
-     "last": -1.42,
-     "prev": 0.81,
-     "last_date": "2026-12-26",
-     "last_opp": "WSH",
-     "won": false
+     "side": "Under",
+     "last": 1.55,
+     "prev": 0.6,
+     "last_date": "2026-12-27",
+     "last_opp": "MIL",
+     "won": true
+    },
+    {
+     "team": "SA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.24,
+     "prev": -0.12,
+     "last_date": "2026-12-27",
+     "last_opp": "ATL",
+     "won": true
     },
     {
      "team": "TOR",
@@ -499,20 +503,20 @@
      "team": "LAC",
      "status": "one game",
      "side": "Over",
-     "last": -0.87,
-     "prev": -0.43,
-     "last_date": "2026-12-26",
-     "last_opp": "MEM",
+     "last": -0.81,
+     "prev": -0.78,
+     "last_date": "2026-12-27",
+     "last_opp": "PHI",
      "won": false
     }
    ]
   },
   "B": {
    "record": {
-    "w": 9,
+    "w": 11,
     "l": 7,
     "p": 0,
-    "units": 1.18
+    "units": 3.0
    },
    "passed_record": {
     "w": 20,
@@ -529,7 +533,9 @@
      "side": "Over",
      "line": 220.5,
      "posted": "2026-12-27 13:42 ET",
-     "passed": false
+     "passed": false,
+     "final": 236,
+     "result": "W"
     },
     {
      "id": "401910201",
@@ -539,7 +545,9 @@
      "side": "Under",
      "line": 218.5,
      "posted": "2026-12-27 13:42 ET",
-     "passed": false
+     "passed": false,
+     "final": 201,
+     "result": "W"
     },
     {
      "id": "401909099",
@@ -1133,43 +1141,43 @@
    ],
    "watch": [
     {
-     "team": "DET",
+     "team": "ORL",
      "status": "triggered",
      "side": "Under",
-     "last": 1.54,
-     "prev": 1.29,
-     "last_date": "2026-12-26",
-     "last_opp": "CHI",
+     "last": 1.81,
+     "prev": 0.86,
+     "last_date": "2026-12-27",
+     "last_opp": "MIL",
      "won": true
-    },
-    {
-     "team": "PHI",
-     "status": "triggered",
-     "side": "Over",
-     "last": -0.89,
-     "prev": -2.07,
-     "last_date": "2026-12-25",
-     "last_opp": "LAL",
-     "won": true
-    },
-    {
-     "team": "POR",
-     "status": "one game",
-     "side": "Over",
-     "last": -1.7,
-     "prev": 0.54,
-     "last_date": "2026-12-26",
-     "last_opp": "WSH",
-     "won": false
     },
     {
      "team": "CHA",
+     "status": "triggered",
+     "side": "Under",
+     "last": 1.4,
+     "prev": 1.46,
+     "last_date": "2026-12-27",
+     "last_opp": "MIA",
+     "won": true
+    },
+    {
+     "team": "LAC",
+     "status": "triggered",
+     "side": "Over",
+     "last": -1.07,
+     "prev": -1.04,
+     "last_date": "2026-12-27",
+     "last_opp": "PHI",
+     "won": false
+    },
+    {
+     "team": "LAL",
      "status": "one game",
      "side": "Under",
-     "last": 1.62,
-     "prev": 0.21,
-     "last_date": "2026-12-26",
-     "last_opp": "ATL",
+     "last": 1.88,
+     "prev": -0.58,
+     "last_date": "2026-12-27",
+     "last_opp": "MEM",
      "won": true
     },
     {
@@ -1183,6 +1191,16 @@
      "won": true
     },
     {
+     "team": "SA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.11,
+     "prev": -0.26,
+     "last_date": "2026-12-27",
+     "last_opp": "ATL",
+     "won": true
+    },
+    {
      "team": "TOR",
      "status": "one game",
      "side": "Over",
@@ -1193,23 +1211,13 @@
      "won": false
     },
     {
-     "team": "LAC",
+     "team": "GS",
      "status": "one game",
      "side": "Over",
-     "last": -0.94,
-     "prev": -0.5,
-     "last_date": "2026-12-26",
-     "last_opp": "MEM",
-     "won": false
-    },
-    {
-     "team": "ORL",
-     "status": "one game",
-     "side": "Under",
-     "last": 0.86,
-     "prev": 0.15,
-     "last_date": "2026-12-26",
-     "last_opp": "TOR",
+     "last": -0.86,
+     "prev": 0.16,
+     "last_date": "2026-12-27",
+     "last_opp": "MIN",
      "won": true
     }
    ]
@@ -1329,15 +1337,15 @@
    "fastest": [
     {
      "team": "ATL",
-     "gap": -1.05
+     "gap": -1.06
     },
     {
      "team": "MIA",
-     "gap": -0.82
+     "gap": -0.84
     },
     {
      "team": "MEM",
-     "gap": -0.45
+     "gap": -0.47
     },
     {
      "team": "CHI",
@@ -1345,16 +1353,16 @@
     },
     {
      "team": "POR",
-     "gap": -0.27
+     "gap": -0.26
     }
    ]
   },
   "R": {
    "record": {
-    "w": 11,
+    "w": 12,
     "l": 12,
     "p": 0,
-    "units": -2.0
+    "units": -1.09
    },
    "passed_record": {
     "w": 0,
@@ -1373,7 +1381,9 @@
      "spread": 10.5,
      "line": "+10.5",
      "posted": "2026-12-27 13:42 ET",
-     "passed": false
+     "passed": false,
+     "final": "129-123",
+     "result": "W"
     },
     {
      "id": "401910188",
