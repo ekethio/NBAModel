@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28 22:43 ET",
- "today": "2026-12-28",
+ "updatedAt": "2026-12-29 16:52 ET",
+ "today": "2026-12-29",
  "models": {
   "A": {
    "record": {
@@ -16,6 +16,16 @@
     "units": 3.0
    },
    "history": [
+    {
+     "id": "401910212",
+     "date": "2026-12-29",
+     "tip": "2026-12-30T00:00Z",
+     "matchup": "ORL @ CHA",
+     "side": "Under",
+     "line": 204.5,
+     "posted": "2026-12-29 16:52 ET",
+     "passed": false
+    },
     {
      "id": "401910205",
      "date": "2026-12-27",
@@ -525,6 +535,26 @@
     "units": 5.18
    },
    "history": [
+    {
+     "id": "401910212",
+     "date": "2026-12-29",
+     "tip": "2026-12-30T00:00Z",
+     "matchup": "ORL @ CHA",
+     "side": "Under",
+     "line": 204.5,
+     "posted": "2026-12-29 16:52 ET",
+     "passed": false
+    },
+    {
+     "id": "401910213",
+     "date": "2026-12-29",
+     "tip": "2026-12-30T00:00Z",
+     "matchup": "LAC @ IND",
+     "side": "Over",
+     "line": 221.5,
+     "posted": "2026-12-29 16:52 ET",
+     "passed": true
+    },
     {
      "id": "401910205",
      "date": "2026-12-27",
@@ -1209,16 +1239,6 @@
      "last_date": "2026-12-27",
      "last_opp": "ATL",
      "won": true
-    },
-    {
-     "team": "GS",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.86,
-     "prev": 0.16,
-     "last_date": "2026-12-27",
-     "last_opp": "MIN",
-     "won": true
     }
    ]
   },
@@ -1236,6 +1256,16 @@
     "units": 0
    },
    "history": [
+    {
+     "id": "401910211",
+     "date": "2026-12-29",
+     "tip": "2026-12-30T00:00Z",
+     "matchup": "CHI @ ATL",
+     "side": "Over",
+     "line": 233.5,
+     "posted": "2026-12-29 16:52 ET",
+     "passed": false
+    },
     {
      "id": "401910177",
      "date": "2026-12-23",
