@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28 19:14 ET",
+ "updatedAt": "2026-12-28 22:43 ET",
  "today": "2026-12-28",
  "models": {
   "A": {
@@ -450,6 +450,16 @@
      "won": true
     },
     {
+     "team": "TOR",
+     "status": "triggered",
+     "side": "Over",
+     "last": -1.61,
+     "prev": -1.22,
+     "last_date": "2026-12-28",
+     "last_opp": "NO",
+     "won": true
+    },
+    {
      "team": "LAL",
      "status": "one game",
      "side": "Under",
@@ -488,16 +498,6 @@
      "last_date": "2026-12-27",
      "last_opp": "ATL",
      "won": true
-    },
-    {
-     "team": "TOR",
-     "status": "one game",
-     "side": "Over",
-     "last": -1.04,
-     "prev": 1.29,
-     "last_date": "2026-12-26",
-     "last_opp": "ORL",
-     "won": false
     },
     {
      "team": "LAC",
@@ -1151,6 +1151,16 @@
      "won": true
     },
     {
+     "team": "TOR",
+     "status": "triggered",
+     "side": "Over",
+     "last": -1.64,
+     "prev": -1.25,
+     "last_date": "2026-12-28",
+     "last_opp": "NO",
+     "won": true
+    },
+    {
      "team": "CHA",
      "status": "triggered",
      "side": "Under",
@@ -1199,16 +1209,6 @@
      "last_date": "2026-12-27",
      "last_opp": "ATL",
      "won": true
-    },
-    {
-     "team": "TOR",
-     "status": "one game",
-     "side": "Over",
-     "last": -1.02,
-     "prev": 1.31,
-     "last_date": "2026-12-26",
-     "last_opp": "ORL",
-     "won": false
     },
     {
      "team": "GS",
