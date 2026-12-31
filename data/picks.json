@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-30 20:43 ET",
- "today": "2026-12-30",
+ "updatedAt": "2026-12-31 16:27 ET",
+ "today": "2026-12-31",
  "models": {
   "A": {
    "record": {
     "w": 10,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "units": 1.09
+    "units": 0.09
    },
    "passed_record": {
     "w": 11,
@@ -24,7 +24,9 @@
      "side": "Over",
      "line": 217.5,
      "posted": "2026-12-30 14:53 ET",
-     "passed": false
+     "passed": false,
+     "final": 213,
+     "result": "L"
     },
     {
      "id": "401910212",
@@ -462,16 +464,6 @@
    ],
    "watch": [
     {
-     "team": "TOR",
-     "status": "triggered",
-     "side": "Over",
-     "last": -1.61,
-     "prev": -1.22,
-     "last_date": "2026-12-28",
-     "last_opp": "NO",
-     "won": true
-    },
-    {
      "team": "DAL",
      "status": "triggered",
      "side": "Under",
@@ -482,13 +474,13 @@
      "won": true
     },
     {
-     "team": "PHI",
+     "team": "TOR",
      "status": "one game",
-     "side": "Over",
-     "last": -1.46,
-     "prev": -0.39,
-     "last_date": "2026-12-29",
-     "last_opp": "SAC",
+     "side": "Under",
+     "last": 1.19,
+     "prev": -1.42,
+     "last_date": "2026-12-30",
+     "last_opp": "WSH",
      "won": true
     },
     {
@@ -500,6 +492,16 @@
      "last_date": "2026-12-29",
      "last_opp": "OKC",
      "won": false
+    },
+    {
+     "team": "SA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.02,
+     "prev": 0.39,
+     "last_date": "2026-12-31",
+     "last_opp": "CHA",
+     "won": true
     },
     {
      "team": "ATL",
@@ -532,6 +534,16 @@
      "won": false
     },
     {
+     "team": "NO",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.82,
+     "prev": 0.41,
+     "last_date": "2026-12-30",
+     "last_opp": "DET",
+     "won": false
+    },
+    {
      "team": "SAC",
      "status": "one game",
      "side": "Over",
@@ -546,9 +558,9 @@
   "B": {
    "record": {
     "w": 12,
-    "l": 7,
+    "l": 8,
     "p": 0,
-    "units": 3.91
+    "units": 2.91
    },
    "passed_record": {
     "w": 21,
@@ -565,7 +577,9 @@
      "side": "Over",
      "line": 217.5,
      "posted": "2026-12-30 14:53 ET",
-     "passed": false
+     "passed": false,
+     "final": 213,
+     "result": "L"
     },
     {
      "id": "401910212",
@@ -1207,16 +1221,6 @@
    ],
    "watch": [
     {
-     "team": "TOR",
-     "status": "triggered",
-     "side": "Over",
-     "last": -1.64,
-     "prev": -1.25,
-     "last_date": "2026-12-28",
-     "last_opp": "NO",
-     "won": true
-    },
-    {
      "team": "DAL",
      "status": "triggered",
      "side": "Under",
@@ -1237,13 +1241,13 @@
      "won": false
     },
     {
-     "team": "PHI",
+     "team": "TOR",
      "status": "one game",
-     "side": "Over",
-     "last": -1.13,
-     "prev": -0.05,
-     "last_date": "2026-12-29",
-     "last_opp": "SAC",
+     "side": "Under",
+     "last": 1.24,
+     "prev": -1.38,
+     "last_date": "2026-12-30",
+     "last_opp": "WSH",
      "won": true
     },
     {
@@ -1264,6 +1268,36 @@
      "prev": -0.02,
      "last_date": "2026-12-29",
      "last_opp": "PHI",
+     "won": false
+    },
+    {
+     "team": "CHA",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.99,
+     "prev": -0.56,
+     "last_date": "2026-12-31",
+     "last_opp": "SA",
+     "won": false
+    },
+    {
+     "team": "SA",
+     "status": "one game",
+     "side": "Under",
+     "last": 0.93,
+     "prev": 0.3,
+     "last_date": "2026-12-31",
+     "last_opp": "CHA",
+     "won": true
+    },
+    {
+     "team": "NO",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.88,
+     "prev": 0.35,
+     "last_date": "2026-12-30",
+     "last_opp": "DET",
      "won": false
     },
     {
@@ -1415,7 +1449,7 @@
    "fastest": [
     {
      "team": "ATL",
-     "gap": -1.04
+     "gap": -1.05
     },
     {
      "team": "MIA",
@@ -1427,11 +1461,11 @@
     },
     {
      "team": "CHI",
-     "gap": -0.4
+     "gap": -0.39
     },
     {
      "team": "POR",
-     "gap": -0.27
+     "gap": -0.28
     }
    ]
   },
