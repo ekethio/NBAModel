@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31 20:55 ET",
- "today": "2026-12-31",
+ "updatedAt": "2027-01-01 12:56 ET",
+ "today": "2027-01-01",
  "models": {
   "A": {
    "record": {
@@ -16,6 +16,26 @@
     "units": 3.0
    },
    "history": [
+    {
+     "id": "401910239",
+     "date": "2027-01-01",
+     "tip": "2027-01-02T01:30Z",
+     "matchup": "DAL @ HOU",
+     "side": "Under",
+     "line": 219.5,
+     "posted": "2027-01-01 12:56 ET",
+     "passed": false
+    },
+    {
+     "id": "401910238",
+     "date": "2027-01-01",
+     "tip": "2027-01-02T01:00Z",
+     "matchup": "PHI @ MIL",
+     "side": "Under",
+     "line": 229.5,
+     "posted": "2027-01-01 12:56 ET",
+     "passed": true
+    },
     {
      "id": "401910221",
      "date": "2026-12-30",
@@ -484,6 +504,16 @@
      "won": false
     },
     {
+     "team": "MIA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.61,
+     "prev": 0.53,
+     "last_date": "2026-12-31",
+     "last_opp": "OKC",
+     "won": false
+    },
+    {
      "team": "TOR",
      "status": "one game",
      "side": "Under",
@@ -491,6 +521,16 @@
      "prev": -1.42,
      "last_date": "2026-12-30",
      "last_opp": "WSH",
+     "won": true
+    },
+    {
+     "team": "LAL",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.18,
+     "prev": -0.07,
+     "last_date": "2026-12-31",
+     "last_opp": "NO",
      "won": true
     },
     {
@@ -534,6 +574,16 @@
      "won": false
     },
     {
+     "team": "NY",
+     "status": "one game",
+     "side": "Over",
+     "last": -0.87,
+     "prev": -0.31,
+     "last_date": "2026-12-31",
+     "last_opp": "PHX",
+     "won": false
+    },
+    {
      "team": "CLE",
      "status": "one game",
      "side": "Over",
@@ -542,16 +592,6 @@
      "last_date": "2026-12-31",
      "last_opp": "LAC",
      "won": true
-    },
-    {
-     "team": "NO",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.82,
-     "prev": 0.41,
-     "last_date": "2026-12-30",
-     "last_opp": "DET",
-     "won": false
     }
    ]
   },
@@ -569,6 +609,26 @@
     "units": 6.09
    },
    "history": [
+    {
+     "id": "401910239",
+     "date": "2027-01-01",
+     "tip": "2027-01-02T01:30Z",
+     "matchup": "DAL @ HOU",
+     "side": "Under",
+     "line": 219.5,
+     "posted": "2027-01-01 12:56 ET",
+     "passed": false
+    },
+    {
+     "id": "401910238",
+     "date": "2027-01-01",
+     "tip": "2027-01-02T01:00Z",
+     "matchup": "PHI @ MIL",
+     "side": "Under",
+     "line": 229.5,
+     "posted": "2027-01-01 12:56 ET",
+     "passed": true
+    },
     {
      "id": "401910221",
      "date": "2026-12-30",
@@ -1241,6 +1301,26 @@
      "won": false
     },
     {
+     "team": "MIA",
+     "status": "one game",
+     "side": "Under",
+     "last": 1.63,
+     "prev": 0.54,
+     "last_date": "2026-12-31",
+     "last_opp": "OKC",
+     "won": false
+    },
+    {
+     "team": "LAL",
+     "status": "one game",
+     "side": "Over",
+     "last": -1.56,
+     "prev": -0.44,
+     "last_date": "2026-12-31",
+     "last_opp": "NO",
+     "won": true
+    },
+    {
      "team": "TOR",
      "status": "one game",
      "side": "Under",
@@ -1299,16 +1379,6 @@
      "last_date": "2026-12-31",
      "last_opp": "CHA",
      "won": true
-    },
-    {
-     "team": "NO",
-     "status": "one game",
-     "side": "Over",
-     "last": -0.88,
-     "prev": 0.35,
-     "last_date": "2026-12-30",
-     "last_opp": "DET",
-     "won": false
     },
     {
      "team": "POR",
@@ -1453,7 +1523,7 @@
     },
     {
      "team": "MIA",
-     "gap": -0.83
+     "gap": -0.8
     },
     {
      "team": "MEM",
