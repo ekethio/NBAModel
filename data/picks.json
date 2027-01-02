@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01 16:44 ET",
+ "updatedAt": "2027-01-01 20:59 ET",
  "today": "2027-01-01",
  "models": {
   "A": {
@@ -541,16 +541,6 @@
      "prev": -0.56,
      "last_date": "2026-12-31",
      "last_opp": "MIN",
-     "won": true
-    },
-    {
-     "team": "SA",
-     "status": "one game",
-     "side": "Under",
-     "last": 1.02,
-     "prev": 0.39,
-     "last_date": "2026-12-31",
-     "last_opp": "CHA",
      "won": true
     },
     {
@@ -1369,16 +1359,6 @@
      "last_date": "2026-12-31",
      "last_opp": "ORL",
      "won": false
-    },
-    {
-     "team": "SA",
-     "status": "one game",
-     "side": "Under",
-     "last": 0.93,
-     "prev": 0.3,
-     "last_date": "2026-12-31",
-     "last_opp": "CHA",
-     "won": true
     },
     {
      "team": "POR",
